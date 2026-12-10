@@ -76,7 +76,7 @@ h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
 .intro strong{color:var(--ink)}
 @media (max-width:600px){.intro{font-size:.9rem}}
 
-.game{grid-area:game;display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.game{position:relative;grid-area:game;display:flex;flex-direction:column;gap:.9rem;min-width:0}
 
 /* STAGE */
 .stage{
@@ -363,6 +363,81 @@ h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
 
 .update-toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:400;background:var(--ink);color:#fff;border-radius:99px;padding:.6rem 1.2rem;font-weight:500;box-shadow:3px 3px 0 var(--red)}
 @media (prefers-reduced-motion:reduce){body::before{animation:none}}
+/* ---------- JUL: julekveld i Bergen ---------- */
+html.jul{--night:#0d1736;--night2:#1b2d5e;--xred:#d81c34;--xgreen:#1f8a4c;--gold:#f2c14e;--snow:#f4f8ff}
+html.jul{background:#243c78}
+html.jul body{background:linear-gradient(180deg,#081030 0,#12214c 420px,#1c3268 900px,#243c78 100%);color:var(--ink);padding-bottom:150px}
+html.jul body::before{width:140vw;height:60vh;border-radius:0;top:0;left:50%;transform:translateX(-50%);opacity:.5;
+  background:radial-gradient(ellipse 40% 60% at 25% 0%,rgba(60,255,160,.38),transparent 70%),radial-gradient(ellipse 35% 55% at 60% 5%,rgba(120,90,255,.32),transparent 70%),radial-gradient(ellipse 30% 50% at 85% 0%,rgba(40,220,190,.3),transparent 70%);
+  filter:blur(8px);animation:aurora 14s ease-in-out infinite alternate}
+@keyframes aurora{0%{transform:translateX(-50%) skewX(-6deg);opacity:.42}50%{transform:translateX(-47%) skewX(4deg);opacity:.62}100%{transform:translateX(-53%) skewX(-2deg);opacity:.48}}
+html.jul body::after{content:'';position:absolute;left:0;right:0;bottom:0;height:170px;pointer-events:none;z-index:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 170' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M0 95 C120 60 220 40 330 62 C420 80 470 30 600 22 C720 14 800 58 900 50 C1000 42 1080 18 1200 34 C1290 46 1350 70 1400 66 L1400 170 L0 170Z' fill='%231b2d5e'/%3E%3Cpath d='M0 95 C120 60 220 40 330 62 C420 80 470 30 600 22 C720 14 800 58 900 50 C1000 42 1080 18 1200 34 C1290 46 1350 70 1400 66' fill='none' stroke='%23e8f1ff' stroke-width='5' stroke-linecap='round' opacity='.85'/%3E%3Ccircle cx='460' cy='76' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='905' cy='73' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='749' cy='85' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='99' cy='90' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='71' cy='87' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='115' cy='74' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='597' cy='103' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='188' cy='79' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='873' cy='108' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='805' cy='86' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1348' cy='72' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1188' cy='82' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='216' cy='75' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='440' cy='103' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='266' cy='93' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='889' cy='85' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='765' cy='73' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='101' cy='78' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='945' cy='87' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='447' cy='93' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='636' cy='82' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1100' cy='98' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='352' cy='93' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='734' cy='105' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1012' cy='82' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1353' cy='75' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='589' cy='100' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='227' cy='90' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='73' cy='97' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1060' cy='93' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1211' cy='83' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='966' cy='94' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='809' cy='88' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1162' cy='108' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='665' cy='97' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='103' cy='98' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='900' cy='110' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='1138' cy='81' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='545' cy='97' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Ccircle cx='51' cy='88' r='1.4' fill='%23ffd98a' opacity='.8'/%3E%3Cpath d='M-10 144 L-10 65 L16.0 32 L42 65 L42 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-14 68 L16.0 28 L46 68 L40 73 Q29.0 63 16.0 40 Q3.0 67 -7 74Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1' y='79' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='20' y='79' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1' y='99' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='20' y='99' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1' y='119' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='20' y='119' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='16.0' cy='57' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M42 144 L42 70 L68.0 36 L94 70 L94 144Z' fill='%23efe6d2' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M38 73 L68.0 32 L98 73 L92 78 Q81.0 68 68.0 44 Q55.0 72 45 79Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='53' y='84' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='72' y='84' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='53' y='104' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='72' y='104' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='53' y='124' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='72' y='124' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='68.0' cy='62' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M96 144 L96 77 L128.0 50 L160 77 L160 144Z' fill='%23e8dcc0' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M92 80 L128.0 46 L164 80 L158 85 Q144.0 75 128.0 58 Q112.0 79 99 86Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='110' y='91' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='133' y='91' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='110' y='111' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='133' y='111' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='128.0' cy='69' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M162 144 L162 76 L188.0 50 L214 76 L214 144Z' fill='%23d9a441' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M158 79 L188.0 46 L218 79 L212 84 Q201.0 74 188.0 58 Q175.0 78 165 85Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='173' y='90' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='192' y='90' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='173' y='110' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='192' y='110' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='188.0' cy='68' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M214 144 L214 70 L237.0 38 L260 70 L260 144Z' fill='%23efe6d2' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M210 73 L237.0 34 L264 73 L258 78 Q248.5 68 237.0 46 Q225.5 72 217 79Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='224' y='84' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='241' y='84' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='224' y='104' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='241' y='104' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='224' y='124' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='241' y='124' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='237.0' cy='62' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M260 144 L260 74 L283.0 47 L306 74 L306 144Z' fill='%23a8342a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M256 77 L283.0 43 L310 77 L304 82 Q294.5 72 283.0 55 Q271.5 76 263 83Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='270' y='88' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='287' y='88' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='270' y='108' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='287' y='108' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='283.0' cy='66' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M306 144 L306 78 L329.0 50 L352 78 L352 144Z' fill='%23efe6d2' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M302 81 L329.0 46 L356 81 L350 86 Q340.5 76 329.0 58 Q317.5 80 309 87Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='316' y='92' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='333' y='92' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='316' y='112' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='333' y='112' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='329.0' cy='70' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M352 144 L352 70 L384.0 37 L416 70 L416 144Z' fill='%23c25b2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M348 73 L384.0 33 L420 73 L414 78 Q400.0 68 384.0 45 Q368.0 72 355 79Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='366' y='84' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='389' y='84' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='366' y='104' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='389' y='104' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='366' y='124' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='389' y='124' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='384.0' cy='62' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M418 144 L418 78 L441.0 50 L464 78 L464 144Z' fill='%238e2f2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M414 81 L441.0 46 L468 81 L462 86 Q452.5 76 441.0 58 Q429.5 80 421 87Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='428' y='92' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='445' y='92' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='428' y='112' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='445' y='112' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='441.0' cy='70' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M466 144 L466 62 L489.0 28 L512 62 L512 144Z' fill='%23d9a441' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M462 65 L489.0 24 L516 65 L510 70 Q500.5 60 489.0 36 Q477.5 64 469 71Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='476' y='76' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='493' y='76' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='476' y='96' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='493' y='96' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='476' y='116' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='493' y='116' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='489.0' cy='54' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M512 144 L512 59 L538.0 27 L564 59 L564 144Z' fill='%23b5452c' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M508 62 L538.0 23 L568 62 L562 67 Q551.0 57 538.0 35 Q525.0 61 515 68Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='523' y='73' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='542' y='73' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='523' y='93' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='542' y='93' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='523' y='113' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='542' y='113' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='538.0' cy='51' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M564 144 L564 76 L596.0 45 L628 76 L628 144Z' fill='%23b5452c' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M560 79 L596.0 41 L632 79 L626 84 Q612.0 74 596.0 53 Q580.0 78 567 85Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='578' y='90' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='601' y='90' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='578' y='110' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='601' y='110' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='596.0' cy='68' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M628 144 L628 77 L651.0 48 L674 77 L674 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M624 80 L651.0 44 L678 80 L672 85 Q662.5 75 651.0 56 Q639.5 79 631 86Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='638' y='91' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='655' y='91' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='638' y='111' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='655' y='111' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='651.0' cy='69' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M676 144 L676 69 L699.0 42 L722 69 L722 144Z' fill='%238e2f2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M672 72 L699.0 38 L726 72 L720 77 Q710.5 67 699.0 50 Q687.5 71 679 78Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='686' y='83' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='703' y='83' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='686' y='103' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='703' y='103' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='686' y='123' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='703' y='123' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='699.0' cy='61' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M722 144 L722 82 L751.0 49 L780 82 L780 144Z' fill='%23efe6d2' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M718 85 L751.0 45 L784 85 L778 90 Q765.5 80 751.0 57 Q736.5 84 725 91Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='735' y='96' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='756' y='96' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='735' y='116' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='756' y='116' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='751.0' cy='74' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M780 144 L780 80 L803.0 52 L826 80 L826 144Z' fill='%23c25b2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M776 83 L803.0 48 L830 83 L824 88 Q814.5 78 803.0 60 Q791.5 82 783 89Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='790' y='94' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='807' y='94' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='790' y='114' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='807' y='114' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='803.0' cy='72' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M826 144 L826 84 L852.0 57 L878 84 L878 144Z' fill='%23a8342a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M822 87 L852.0 53 L882 87 L876 92 Q865.0 82 852.0 65 Q839.0 86 829 93Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='837' y='98' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='856' y='98' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='837' y='118' width='10' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='856' y='118' width='10' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='852.0' cy='76' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M878 144 L878 76 L901.0 46 L924 76 L924 144Z' fill='%23b5452c' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M874 79 L901.0 42 L928 79 L922 84 Q912.5 74 901.0 54 Q889.5 78 881 85Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='888' y='90' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='905' y='90' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='888' y='110' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='905' y='110' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='901.0' cy='68' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M924 144 L924 61 L947.0 28 L970 61 L970 144Z' fill='%238e2f2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M920 64 L947.0 24 L974 64 L968 69 Q958.5 59 947.0 36 Q935.5 63 927 70Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='934' y='75' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='951' y='75' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='934' y='95' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='951' y='95' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='934' y='115' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='951' y='115' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='947.0' cy='53' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M970 144 L970 70 L993.0 44 L1016 70 L1016 144Z' fill='%23e8dcc0' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M966 73 L993.0 40 L1020 73 L1014 78 Q1004.5 68 993.0 52 Q981.5 72 973 79Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='980' y='84' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='997' y='84' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='980' y='104' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='997' y='104' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='980' y='124' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='997' y='124' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='993.0' cy='62' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1018 144 L1018 59 L1050.0 25 L1082 59 L1082 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1014 62 L1050.0 21 L1086 62 L1080 67 Q1066.0 57 1050.0 33 Q1034.0 61 1021 68Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1032' y='73' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1055' y='73' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1032' y='93' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1055' y='93' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1032' y='113' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1055' y='113' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1050.0' cy='51' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1082 144 L1082 74 L1114.0 44 L1146 74 L1146 144Z' fill='%23b5452c' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1078 77 L1114.0 40 L1150 77 L1144 82 Q1130.0 72 1114.0 52 Q1098.0 76 1085 83Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1096' y='88' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1119' y='88' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1096' y='108' width='13' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1119' y='108' width='13' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1114.0' cy='66' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1148 144 L1148 67 L1177.0 34 L1206 67 L1206 144Z' fill='%23b5452c' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1144 70 L1177.0 30 L1210 70 L1204 75 Q1191.5 65 1177.0 42 Q1162.5 69 1151 76Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1161' y='81' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1182' y='81' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1161' y='101' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1182' y='101' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1161' y='121' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1182' y='121' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1177.0' cy='59' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1208 144 L1208 59 L1237.0 31 L1266 59 L1266 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1204 62 L1237.0 27 L1270 62 L1264 67 Q1251.5 57 1237.0 39 Q1222.5 61 1211 68Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1221' y='73' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1242' y='73' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1221' y='93' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1242' y='93' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1221' y='113' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1242' y='113' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1237.0' cy='51' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1268 144 L1268 72 L1291.0 44 L1314 72 L1314 144Z' fill='%23c25b2a' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1264 75 L1291.0 40 L1318 75 L1312 80 Q1302.5 70 1291.0 52 Q1279.5 74 1271 81Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1278' y='86' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1295' y='86' width='9' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1278' y='106' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1295' y='106' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1278' y='126' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1295' y='126' width='9' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1291.0' cy='64' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1314 144 L1314 74 L1343.0 43 L1372 74 L1372 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1310 77 L1343.0 39 L1376 77 L1370 82 Q1357.5 72 1343.0 51 Q1328.5 76 1317 83Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1327' y='88' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1348' y='88' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1327' y='108' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1348' y='108' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1343.0' cy='66' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M1372 144 L1372 68 L1401.0 41 L1430 68 L1430 144Z' fill='%23c9862e' stroke='%2314141c' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M1368 71 L1401.0 37 L1434 71 L1428 76 Q1415.5 66 1401.0 49 Q1386.5 70 1375 77Z' fill='%23fff' stroke='%2314141c' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='1385' y='82' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1406' y='82' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1385' y='102' width='12' height='12' rx='1.5' fill='%233a3550' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1406' y='102' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1385' y='122' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Crect x='1406' y='122' width='12' height='12' rx='1.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Ccircle cx='1401.0' cy='60' r='4.5' fill='%23ffd36b' stroke='%2314141c' stroke-width='1.6'/%3E%3Cpath d='M0 140 C200 130 380 146 600 138 C820 130 1040 148 1400 136 L1400 170 L0 170Z' fill='%23f4f8ff' stroke='%2314141c' stroke-width='3'/%3E%3C/svg%3E") center bottom/auto 100% repeat-x}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 28% 8%,#fff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 46% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 64% 12%,#fff 50%,transparent 51%),radial-gradient(1.3px 1.3px at 81% 26%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 92% 6%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 6% 40%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 55% 44%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 74% 52%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 36% 58%,#fff 50%,transparent 51%);animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.55}to{opacity:1}}
+/* Lyslenke over toppen av sida */
+#pageLights{position:absolute;left:0;right:0;top:0;height:46px;pointer-events:none;z-index:150;overflow:hidden}
+#pageLights svg{position:absolute;inset:0;width:100%;height:100%}
+#pageLights i{position:absolute;width:11px;height:17px;margin-left:-5.5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;border:1.5px solid #14141c;transform-origin:50% -4px;animation:bulb 2.4s ease-in-out infinite}
+#pageLights i::before{content:'';position:absolute;left:1.5px;top:-6px;width:5px;height:6px;background:#2a3a2e;border-radius:2px}
+@keyframes bulb{0%,100%{filter:brightness(1);box-shadow:0 0 10px 3px var(--c)}50%{filter:brightness(.55);box-shadow:0 0 2px 0 var(--c)}}
+/* Overskrift */
+html.jul header{padding-top:22px}
+html.jul h1{color:#fff7ea;text-shadow:3px 3px 0 var(--xred),6px 6px 0 #14141c}
+html.jul h1 em{-webkit-text-stroke:2px var(--gold);text-shadow:none;background:linear-gradient(90deg,transparent,transparent);}
+html.jul .intro{color:#c9d6f3}
+html.jul .intro strong{color:#fff;background:linear-gradient(transparent 60%,rgba(216,28,52,.7) 60%)}
+html.jul .hint{color:#aebde0}
+html.jul #badge{color:#c9d6f3}
+html.jul #badge.fri{color:#ffd36b}
+/* Kort og boksar: raud skugge i staden for svart, så dei løftar seg frå natta */
+html.jul .stage{background:#1a2a52;box-shadow:8px 8px 0 var(--xred),8px 8px 0 2px #14141c}
+html.jul .board{box-shadow:6px 6px 0 var(--xgreen),6px 6px 0 2px #14141c;background:#fffdf8}
+html.jul .board h2::after{content:' 🎄';font-size:.9em}
+html.jul .stat{box-shadow:3px 3px 0 #14141c;background:#fffdf8}
+html.jul .stat.hot{background:linear-gradient(180deg,#fff 0%,#fff2f2 100%)}
+html.jul .stat.hot::before{content:'';position:absolute;right:8px;top:6px;width:26px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 20'%3E%3Cpath d='M13 10 C9 2 3 2 1 6 C5 6 6 10 3 13 C8 13 11 12 13 10Z' fill='%231f8a4c' stroke='%23141414' stroke-width='1.2'/%3E%3Cpath d='M13 10 C17 2 23 2 25 6 C21 6 20 10 23 13 C18 13 15 12 13 10Z' fill='%231f8a4c' stroke='%23141414' stroke-width='1.2'/%3E%3Ccircle cx='11' cy='12' r='3' fill='%23d81c34' stroke='%23141414' stroke-width='1'/%3E%3Ccircle cx='15.5' cy='12.5' r='3' fill='%23d81c34' stroke='%23141414' stroke-width='1'/%3E%3Ccircle cx='13' cy='15.5' r='3' fill='%23d81c34' stroke='%23141414' stroke-width='1'/%3E%3C/svg%3E") center/contain no-repeat}
+html.jul .mini-board{box-shadow:3px 3px 0 var(--xred),3px 3px 0 2px #14141c}
+html.jul .stats-link{box-shadow:3px 3px 0 var(--xred)}
+html.jul .stats-link:hover{background:#ffe7a8}
+/* Tidslinja er ein polkagris */
+html.jul .timebar{background:#fff;box-shadow:2px 2px 0 #14141c}
+html.jul .timebar i{background:repeating-linear-gradient(-45deg,#d81c34 0 10px,#fff 10px 20px);background-size:28px 28px;animation:cane 1s linear infinite}
+@keyframes cane{to{background-position:28px 0}}
+/* Startknappen */
+html.jul #actionBtn{background:var(--xred);background-image:radial-gradient(circle at 30% 25%,rgba(255,255,255,.28),transparent 45%)}
+html.jul #actionBtn:hover:not(:disabled){background-color:#ef2340}
+html.jul #actionBtn.tap{background-color:var(--xgreen)}
+html.jul .btn-outer::before{content:'';position:absolute;inset:-7px;border-radius:100px;z-index:0;background:repeating-linear-gradient(-45deg,#d81c34 0 9px,#fff 9px 18px);border:2px solid #14141c}
+html.jul .btn-outer::after{inset:-7px;transform:translateY(6px);z-index:-1}
+html.jul .btn-outer{isolation:isolate}html.jul .btn-outer #actionBtn{position:relative;z-index:1}
+html.jul .fig-cta{background:#fff7ea}
+html.jul .fig-cta.todo{background:var(--gold)}
+html.jul .r-kicker{background:var(--xgreen)}
+html.jul #modal-bg{background:radial-gradient(circle at 50% 25%,rgba(40,70,140,.96),rgba(14,24,58,.98) 70%)}
+html.jul .r-card{box-shadow:0 0 0 6px #fff,0 0 0 9px var(--xred),12px 12px 0 9px rgba(0,0,0,.35)}
+html.jul .r-card::before{content:'';position:absolute;left:-26px;top:-24px;width:86px;height:50px;transform:rotate(-28deg);z-index:6;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 86 50'%3E%3Cpath d='M43 26 C30 4 6 2 6 18 C6 32 28 32 43 26Z' fill='%23d81c34' stroke='%23141414' stroke-width='2.5'/%3E%3Cpath d='M43 26 C56 4 80 2 80 18 C80 32 58 32 43 26Z' fill='%23d81c34' stroke='%23141414' stroke-width='2.5'/%3E%3Cpath d='M40 28 L28 48 L36 46 L40 50 L43 30Z M46 28 L58 48 L50 46 L46 50 L43 30Z' fill='%23b3122a' stroke='%23141414' stroke-width='2'/%3E%3Ccircle cx='43' cy='26' r='7' fill='%23e8243f' stroke='%23141414' stroke-width='2.5'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Snøfall over sida */
+#pageSnow{position:fixed;inset:0;pointer-events:none;z-index:250;overflow:hidden}
+#pageSnow span{position:absolute;top:-30px;color:#fff;text-shadow:0 0 6px rgba(200,225,255,.9);animation:pfall linear infinite,psway ease-in-out infinite alternate}
+@keyframes pfall{to{transform:translateY(calc(100vh + 60px))}}
+@keyframes psway{from{margin-left:-14px}to{margin-left:14px}}
+/* Snøkappar */
+.snowcap{position:absolute;left:8px;right:8px;top:-11px;height:15px;pointer-events:none;z-index:3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 26' preserveAspectRatio='none'%3E%3Cpath d='M2 24 C0 14 8 8 16 11 C22 3 36 2 44 8 C52 2 66 3 72 9 C80 2 96 2 104 8 C112 3 126 4 132 10 C140 2 156 3 164 9 C172 4 188 4 194 11 C200 12 200 20 198 24 Z' fill='%23ffffff' stroke='%231a1a1a' stroke-width='2.2'/%3E%3Cpath d='M8 22 C40 18 70 21 100 19 C130 17 165 21 192 20' fill='none' stroke='%23c9dcf5' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.board,.mini-board,.stat,.btn-outer,.fig-cta,.r-card,.save-box,.timebar,.hud,header h1{position:relative}
+.timebar{overflow:visible}.timebar i{border-radius:99px}
+.btn-outer .snowcap{left:18px;right:18px;top:-16px;height:14px;z-index:2}
+.fig-cta .snowcap{left:16px;right:16px;top:-12px;height:12px}
+.hud>.snowcap{display:none}
+.stat .snowcap{top:-10px;height:13px;left:10px;right:40%}
+.stat.hot .snowcap{right:50%}
+.timebar .snowcap{top:-9px;height:11px;left:12%;right:55%}
+.stagecap{position:absolute;right:auto;z-index:4;height:20px;top:0}
+header h1 .snowcap{left:-4px;right:30%;top:-14px;height:18px}
+.jul-tag{position:absolute;right:-.6em;top:-.55em;transform:rotate(8deg);font:800 .9rem 'DM Sans',sans-serif;letter-spacing:0;color:#fff;-webkit-text-stroke:0;text-shadow:none;background:var(--xgreen);border:2px solid #14141c;border-radius:99px;padding:.15rem .6rem;box-shadow:2px 2px 0 #14141c;white-space:nowrap}
+@media (max-width:600px){html.jul body{padding-bottom:110px}html.jul body::after{height:120px}#pageLights{height:38px}.jul-tag{font-size:.7rem;position:relative;display:inline-block;right:auto;left:auto;top:-.5em;margin-left:.45em;vertical-align:middle}html.jul .controls{background:linear-gradient(rgba(18,33,76,0),#13234f 22%)}html.jul h1{text-shadow:2px 2px 0 var(--xred),4px 4px 0 #14141c}}
+@media (prefers-reduced-motion:reduce){#pageSnow{display:none}#pageLights i,html.jul body::before,html.jul .timebar i,#stars{animation:none}}
 .fig-cta{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:100px;padding:.85rem 1.3rem;cursor:pointer;box-shadow:0 5px 0 var(--ink);transform:translateY(-5px);touch-action:manipulation}
 .fig-cta:hover{background:var(--yellow)}
 .fig-cta.todo{background:var(--yellow);animation:ctaPulse 1.6s ease-in-out infinite}
@@ -370,11 +445,11 @@ h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
 .fig-cta:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .playing .fig-cta{display:none}
 @media (max-width:600px){.fig-cta{flex:1 1 100%;padding:.6rem 1rem;font-size:.95rem;transform:none;box-shadow:0 3px 0 var(--ink)}}
-.fig-bubble{position:absolute;left:0;top:0;z-index:4;transform:translate(-50%,calc(-100% - 14px));max-width:min(230px,60%);
+.fig-bubble{position:absolute;left:0;top:0;z-index:4;transform:translate(-50%,calc(-100% - 14px));max-width:min(230px,60%);min-width:150px;
   background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:.6rem .85rem;font:500 .92rem/1.3 'DM Sans',sans-serif;text-align:left;cursor:pointer;
   box-shadow:4px 4px 0 var(--ink);animation:bubIn .4s cubic-bezier(.34,1.56,.64,1) both}
 .fig-bubble span{display:block;margin-top:.3rem;font-weight:700;color:var(--red);font-size:.82rem}
-.fig-bubble::after{content:'';position:absolute;left:50%;bottom:-13px;width:20px;height:20px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:translateX(-50%) rotate(45deg)}
+.fig-bubble::after{content:'';position:absolute;left:var(--ax,50%);bottom:-13px;width:20px;height:20px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:translateX(-50%) rotate(45deg)}
 .fig-bubble:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @keyframes bubIn{from{opacity:0;transform:translate(-50%,calc(-100% + 6px)) scale(.8)}to{opacity:1;transform:translate(-50%,calc(-100% - 14px)) scale(1)}}
 .head-links{display:flex;gap:.5rem;flex-wrap:wrap}
@@ -409,7 +484,7 @@ h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
   <div class="b-head"><h2>Figuren din</h2><button class="b-done" id="bClose" type="button">Ferdig ✓</button></div>
   <p class="b-note" id="bNote">Endringane syner med ein gong. Figuren blir hugsa i denne nettlesaren.</p>
   <div id="bBody"></div>
-  <div class="b-foot"><button class="chip" id="bRandom" type="button">🎲 Tilfeldig</button><button class="chip" id="bReset" type="button">↺ Tilbakestill</button></div>
+  <div class="b-foot"><button class="chip" id="bJul" type="button">🎄 Juleantrekk</button><button class="chip" id="bRandom" type="button">🎲 Tilfeldig</button><button class="chip" id="bReset" type="button">↺ Tilbakestill</button></div>
 </aside>
 
 <div class="page">
@@ -546,7 +621,7 @@ const GIFS = [
   {label: "Ansatte", desc: "Alle er med", thumb: "data:image/jpeg;base64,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", src: "gifs/200__2_.gif"},
 ];
 
-const SONGS = [
+const VANLEGE_SONGAR = [
   {id:'5NDtRNvnSdbGGAWRqDGMSZ', url:'https://open.spotify.com/track/5NDtRNvnSdbGGAWRqDGMSZ'},
   {id:'0D4GFSlCrHzjJWBZBXGJoK', url:'https://open.spotify.com/track/0D4GFSlCrHzjJWBZBXGJoK'},
   {id:'1luuVnbf5YOFdXXELkWM6j', url:'https://open.spotify.com/track/1luuVnbf5YOFdXXELkWM6j'},
@@ -576,8 +651,33 @@ const SONGS = [
   {id:'518z7AJPjm0oCI8vEN6S5j', url:'https://open.spotify.com/track/518z7AJPjm0oCI8vEN6S5j'},
   {id:'7gzJYO9TskFpD4NnnVOWAj', type:'album', url:'https://open.spotify.com/album/7gzJYO9TskFpD4NnnVOWAj'}, // «It's Easier» er første spor på EP-en
 ];
+// I desember (eller med ?jul i adressa) spelar hjulet julelåtar i staden for den vanlege lista
+const JULESONGAR = [
+  {id:'2VSQrTgsz1e5NtGFv2Cmd0', url:'https://open.spotify.com/track/2VSQrTgsz1e5NtGFv2Cmd0'}, // O Come All Ye Faithful / The First Noel – Nat King Cole
+  {id:'4ElL5bNd72aqdgPnyHtUsi', url:'https://open.spotify.com/track/4ElL5bNd72aqdgPnyHtUsi'}, // Silent Night – The Temptations
+  {id:'7xZsOJBebpV9lsX3XUV7x3', url:'https://open.spotify.com/track/7xZsOJBebpV9lsX3XUV7x3'}, // What Christmas Means To Me – Stevie Wonder
+  {id:'38xhBO2AKrJnjdjVnhJES6', url:'https://open.spotify.com/track/38xhBO2AKrJnjdjVnhJES6'}, // This Christmas – Donny Hathaway
+  {id:'3UgdvE5e7nmHFY6WccxPwC', url:'https://open.spotify.com/track/3UgdvE5e7nmHFY6WccxPwC'}, // Santa Claus Go Straight to the Ghetto – James Brown
+  {id:'3ej9dQptgRAJpVWNf3KdAc', url:'https://open.spotify.com/track/3ej9dQptgRAJpVWNf3KdAc'}, // Every Year, Every Christmas – Luther Vandross
+  {id:'26cgyyF8LIfeRCdID5vTRz', url:'https://open.spotify.com/track/26cgyyF8LIfeRCdID5vTRz'}, // Winter Wonderland – Aretha Franklin
+  {id:'7F0Ro07NyMKFWg4Yauo6z4', url:'https://open.spotify.com/track/7F0Ro07NyMKFWg4Yauo6z4'}, // Rudolph the Red-Nosed Reindeer – The Temptations
+  {id:'3Adcm6OYZUASt6MRoWfJEf', url:'https://open.spotify.com/track/3Adcm6OYZUASt6MRoWfJEf'}, // I Can Hardly Wait 'Til Christmas – The O'Jays
+  {id:'15sxLiiChE5dCW3Y756oas', url:'https://open.spotify.com/track/15sxLiiChE5dCW3Y756oas'}, // I Saw Mommy Kissing Santa Claus – Jackson 5
+  {id:'6pPLhUHaxNy37eIUNYu5JL', url:'https://open.spotify.com/track/6pPLhUHaxNy37eIUNYu5JL'}, // One Wish (For Christmas) – Whitney Houston
+  {id:'4fJkHmCq6M5tsbdI0VjKKQ', url:'https://open.spotify.com/track/4fJkHmCq6M5tsbdI0VjKKQ'}, // Presents for Christmas – Solomon Burke
+  {id:'6ooONDFSbYvPCWSmd1BUUz', url:'https://open.spotify.com/track/6ooONDFSbYvPCWSmd1BUUz'}, // Purple Snowflakes – Marvin Gaye
+  {id:'1DPsX971DJx0ntFazxzL6B', url:'https://open.spotify.com/track/1DPsX971DJx0ntFazxzL6B'}, // Soulful Christmas – James Brown
+  {id:'4safgUsoyFWhdzyhJtTPUF', url:'https://open.spotify.com/track/4safgUsoyFWhdzyhJtTPUF'}, // Jingle Bells – Smokey Robinson & The Miracles
+  {id:'1yi2B0Ca0Xrob1O4R1uW6Z', url:'https://open.spotify.com/track/1yi2B0Ca0Xrob1O4R1uW6Z'}, // Someday At Christmas – Stevie Wonder
+];
+const DESEMBER=(()=>{const q=new URLSearchParams(location.search);if(q.has('ikkjejul'))return false;if(q.has('jul'))return true;return new Date().getMonth()===11})();
+const SONGS = DESEMBER ? JULESONGAR : VANLEGE_SONGAR;
+const SONGBAG_KEY = DESEMBER ? 'fgh-songbag-jul' : 'fgh-songbag';
 
 /* ================= Innstillingar ================= */
+const JUL=(()=>{const q=new URLSearchParams(location.search);if(q.has('ikkjejul'))return false;if(q.has('jul'))return true;
+  const d=new Date(),m=d.getMonth(),day=d.getDate();return m===11||(m===0&&day<=6)})(); // 1. desember – 6. januar
+if(JUL)document.documentElement.classList.add('jul');
 const GAME_TIME  = 10;
 const TAP_BOOST  = 0.32;
 const TAP_DRAG   = 0.16;
@@ -606,7 +706,7 @@ const isTestDay=OPEN_DATES.includes(todayKey);
 const isOpen=isFri||isApr30||testMode||isTestDay;
 const DAYS=['sundag','måndag','tysdag','onsdag','torsdag','fredag','laurdag'];
 const bdg=$('badge');
-if(isFri){bdg.textContent='🎉 Det er fredag, spinn i veg!';bdg.className='fri'}
+if(isFri){bdg.textContent=JUL?'🎄 Det er fredag i jula, spinn i veg!':'🎉 Det er fredag, spinn i veg!';bdg.className='fri'}
 else if(isApr30){bdg.textContent='🌹 30. april er ein slags fredag. Spinn du!';bdg.className='fri'}
 else if(isTestDay){bdg.textContent='🧪 Ope i dag for testing. Vanlegvis er hjulet berre ope på fredagar.';bdg.className='fri'}
 else if(testMode){bdg.textContent='🧪 Testmodus: hjulet er ope sjølv om det ikkje er fredag.';bdg.className='fri'}
@@ -955,6 +1055,7 @@ function initScene(){
   buildWheel();
   setTimeout(()=>{try{buildPerson()}catch(e){console.error(e)}},80); // scena syner først, figuren kjem like etter
   buildStageExtras();
+  buildChristmas();buildChristmas2();
 
   // Gnistar (lysande, legg seg oppå kvarandre)
   const sparkGeo=new THREE.OctahedronGeometry(0.07,0);
@@ -1266,21 +1367,22 @@ const FIG_OPTIONS={
   hairCol:{label:'Hårfarge',type:'color',values:['#f1d9a0','#d8a663','#c8743a','#7a4a2a','#3a2a20','#151515','#b9b9b9']},
   beard:{label:'Skjegg',values:[['full','Fullskjegg'],['stubb','Stubb'],['bart','Bart'],['ingen','Ingen']]},
   beardCol:{label:'Skjeggfarge',type:'color',values:['#e0b878','#b06a3c','#8a4a24','#5a3a26','#2a2420','#a8a8a8']},
-  top:{label:'Jakketype',values:[['dunjakke','🧥 Dunjakke'],['hettegenser','Hettegenser'],['regnjakke','☔ Regnjakke'],['lusekofte','🇳🇴 Lusekofte'],['dress','🤵 Dress'],['skjorte','👔 Skjorte']]},
+  top:{label:'Jakketype',values:[['dunjakke','🧥 Dunjakke'],['hettegenser','Hettegenser'],['regnjakke','☔ Regnjakke'],['lusekofte','🇳🇴 Lusekofte'],['dress','🤵 Dress'],['skjorte','👔 Skjorte'],['julegenser','🎄 Julegenser']]},
   jacket:{label:'Farge',type:'color',values:['#d3ffe7','#ff3d5a','#ffd23f','#ff8f1f','#4d8fff','#26324a','#8a4dff','#1a1a1a','#f4f4f4']},
   pants:{label:'Bukse',type:'color',values:['#26324a','#1a1a1a','#5a5f66','#c8b48a','#7a2a2a']},
   logo:{label:'Logo på jakka',values:[['aege','Æge'],['entro','Entro'],['energima','Energima'],['ingen','Ingen']]},
-  head:{label:'Hovudplagg',values:[['ingen','Ingen'],['lue','🧶 Strikkelue'],['caps','🧢 Caps'],['hjelm','⛑️ Hjelm'],['cowboy','🤠 Cowboyhatt'],['viking','Vikinghjelm'],['krone','👑 Krone'],['partyhatt','🥳 Partyhatt'],['kokkelue','👨‍🍳 Kokkelue'],['bottehatt','Bøttehatt'],['hovudtelefonar','🎧 Hovudtelefonar']]},
+  head:{label:'Hovudplagg',values:[['ingen','Ingen'],['lue','🧶 Strikkelue'],['caps','🧢 Caps'],['hjelm','⛑️ Hjelm'],['cowboy','🤠 Cowboyhatt'],['viking','Vikinghjelm'],['krone','👑 Krone'],['partyhatt','🥳 Partyhatt'],['kokkelue','👨‍🍳 Kokkelue'],['bottehatt','Bøttehatt'],['hovudtelefonar','🎧 Hovudtelefonar'],['nissehue','🎅 Nisselue'],['reinsdyrhorn','🦌 Reinsdyrhorn']]},
   glasses:{label:'Briller',values:[['ingen','Ingen'],['sol','😎 Solbriller'],['runde','🤓 Runde briller']]},
   feet:{label:'Føter',values:[['ski','🎿 Ski'],['joggesko','👟 Joggesko'],['tresko','🥿 Tresko']]},
-  back:{label:'På ryggen',values:[['ingen','Ingen'],['gitar','🎸 El-gitar'],['tuba','📯 Tuba'],['sekk','🎒 Tursekk'],['snobrett','🏂 Snøbrett'],['surfebrett','🏄 Surfebrett'],['kappe','🦸 Superheltkappe']]},
-  front:{label:'Framfor seg',values:[['ingen','Ingen'],['saksofon','🎷 Saksofon'],['slalombriller','🥽 Slalåmbriller'],['medalje','🥇 Medalje'],['kamera','📷 Kamera'],['lei','🌺 Blomsterkrans']]},
-  hand:{label:'I venstre hand',values:[['ingen','Ingen'],['skistav','Skistav'],['flagg','🇪🇸 Spansk flagg'],['kaffi','☕ Kaffikopp'],['paraply','☂️ Paraply'],['ballong','🎈 Ballong'],['mikrofon','🎤 Mikrofon'],['trofe','🏆 Trofé'],['is','🍦 Is'],['tryllestav','🪄 Tryllestav'],['pizza','🍕 Pizza'],['glodesverd','⚔️ Glødesverd']]},
+  back:{label:'På ryggen',values:[['ingen','Ingen'],['gitar','🎸 El-gitar'],['tuba','📯 Tuba'],['sekk','🎒 Tursekk'],['snobrett','🏂 Snøbrett'],['surfebrett','🏄 Surfebrett'],['kappe','🦸 Superheltkappe'],['gavesekk','🎁 Gåvesekk']]},
+  front:{label:'Framfor seg',values:[['ingen','Ingen'],['saksofon','🎷 Saksofon'],['slalombriller','🥽 Slalåmbriller'],['medalje','🥇 Medalje'],['kamera','📷 Kamera'],['lei','🌺 Blomsterkrans'],['skjerf','🧣 Julesjerf']]},
+  hand:{label:'I venstre hand',values:[['ingen','Ingen'],['skistav','Skistav'],['flagg','🇪🇸 Spansk flagg'],['kaffi','☕ Kaffikopp'],['paraply','☂️ Paraply'],['ballong','🎈 Ballong'],['mikrofon','🎤 Mikrofon'],['trofe','🏆 Trofé'],['is','🍦 Is'],['tryllestav','🪄 Tryllestav'],['pizza','🍕 Pizza'],['glodesverd','⚔️ Glødesverd'],['polkagris','🍭 Polkagris']]},
   shoulder:{label:'På skuldra',values:[['ingen','Ingen'],['papegoye','🦜 Papegøye'],['ugle','🦉 Ugle']]},
-  pet:{label:'Følgjesvenn',values:[['ingen','Ingen'],['vasshund','🐕 Portugisisk vasshund'],['katt','🐈 Katt'],['pingvin','🐧 Pingvin'],['rev','🦊 Rev'],['kanin','🐇 Kanin'],['robot','🤖 Robot']]}
+  pet:{label:'Følgjesvenn',values:[['ingen','Ingen'],['vasshund','🐕 Portugisisk vasshund'],['katt','🐈 Katt'],['pingvin','🐧 Pingvin'],['rev','🦊 Rev'],['kanin','🐇 Kanin'],['robot','🤖 Robot'],['reinsdyr','🦌 Reinsdyr (Rudolf)']]}
 };
 function loadFigCfg(){try{const c=Object.assign({},FIG_DEFAULT,JSON.parse(localStorage.getItem('fgh-figur')||'{}'));if(c.logo===true)c.logo='aege';if(c.logo===false)c.logo='ingen';return c}catch(e){return Object.assign({},FIG_DEFAULT)}}
 let FIG_CFG=loadFigCfg();
+try{if(JUL&&!localStorage.getItem('fgh-figur')){FIG_CFG.head='nissehue';FIG_CFG.top='julegenser';FIG_CFG.front='skjerf'}}catch(e){}
 function saveFigCfg(){try{localStorage.setItem('fgh-figur',JSON.stringify(FIG_CFG))}catch(e){}}
 
 const _strandCache={};
@@ -1303,6 +1405,18 @@ function topStyle(top,cfg){
   const jC=rgb(cfg.jacket),dark=mixc(jC,[0,0,0],0.55),dC=rgb(cfg.jacket==='#1a1a1a'||cfg.jacket==='#26324a'?'#4a4f58':'#1f2a36');
   const rib=mixc(jC,[0,0,0],0.18),white=[0.96,0.96,0.94],tie=rgb('#c8102e');
   const ang=(x,z)=>Math.atan2(x,z);
+  if(top==='julegenser'){
+    const R=[0.78,0.07,0.13],W=[0.97,0.96,0.94],G=[0.08,0.4,0.22];
+    const zig=(a,y,yc)=>{const u=((a*10/Math.PI)%1+1)%1;return Math.abs(y-yc-(Math.abs(u-0.5)-0.25)*0.06)<0.011};
+    const flake=(a,y)=>{const u=a*5/Math.PI,v=y*9;const fu=u-Math.floor(u)-0.5,fv=v-Math.floor(v)-0.5;const k=(Math.floor(u)+Math.floor(v))%2===0;
+      return k&&(Math.abs(fu)<0.05&&Math.abs(fv)<0.28||Math.abs(fv)<0.05&&Math.abs(fu)<0.28||Math.abs(Math.abs(fu)-Math.abs(fv))<0.04&&Math.abs(fu)<0.2)};
+    return{
+      torso:(x,y,z)=>{const a=Math.atan2(x,z);if(y<0.085||y>0.97)return G;
+        if(y>0.18&&y<0.3)return zig(a,y,0.24)?R:W;if(y>0.66&&y<0.78)return zig(a,y,0.72)?G:W;
+        if(y>0.78)return R;return flake(a,y)?W:R},
+      ua:(x,y,z)=>{if(y>-0.33&&y<-0.24)return zig(Math.atan2(x,z),y,-0.285)?R:W;return R},
+      fa:(x,y)=>y<-0.3?G:R};
+  }
   if(top==='hettegenser')return{
     torso:(x,y,z)=>{if(y<0.085)return rib;if(z>0.1&&Math.abs(x)<0.2&&y>0.13&&y<0.36)return mixc(jC,[0,0,0],Math.abs(Math.abs(x)-0.2)<0.008||Math.abs(y-0.36)<0.008?0.3:0.08);return jC},
     ua:(x,y)=>jC, fa:(x,y)=>y<-0.3?rib:jC};
@@ -1354,7 +1468,7 @@ function topDetails(top,cfg,zFront,fem,jacketDark,steel){
     for(const s of [-1,1]){const cp=addMesh(torsoGrp,roundBox(0.09,0.06,0.012,0.006,2),white,[s*0.07,0.99,zFront(s*0.07,0.95)+0.02],{cast:false});cp.rotation.z=s*0.55;cp.rotation.x=-0.5;cp.rotation.y=s*0.3}
     if(top==='dress'){addMesh(torsoGrp,new THREE.SphereGeometry(0.03,12,10),std(0xa50d24,{roughness:.4}),[0,0.93,zFront(0,0.93)+0.015],{cast:false}).scale.set(1,0.8,0.6);btn(0.36);btn(0.22)}
     else{for(let y=0.15;y<0.9;y+=0.12)btn(y,0xf0f0f0)}
-  }else if(top==='lusekofte'){
+  }else if(top==='lusekofte'||top==='julegenser'){
     const r=addMesh(torsoGrp,lathe([[0.14,0.96],[0.165,1.0],[0.16,1.07],[0.14,1.06]],40),std(jC,{roughness:.85}),null);r.scale.z=0.92;
     for(let i=0;i<4;i++)btn(0.97-i*0.07,0xc9ced4);
   }
@@ -1362,6 +1476,7 @@ function topDetails(top,cfg,zFront,fem,jacketDark,steel){
 
 // Hovudplagg
 function buildHat(kind,face){
+  if(kind==='nissehue'||kind==='reinsdyrhorn')return buildXmasHat(kind,face);
   if(kind==='cowboy'){
     const brown=std(0x8a5a2b,{roughness:.8});
     const g=new THREE.CylinderGeometry(0.56,0.56,0.022,48,1),p=g.attributes.position;
@@ -1406,6 +1521,7 @@ function buildHat(kind,face){
 
 // Ryggen
 function buildBackExtra(kind,g0){
+  if(kind==='gavesekk')return buildGiftSack(g0);
   if(kind==='snobrett'){
     const b=new THREE.Group();b.position.set(0.12,0.62,-0.5);b.rotation.z=0.42;g0.add(b);
     addMesh(b,roundBox(0.34,1.45,0.03,0.015,3),lacq(0x2a2a2a,{roughness:.3}),null,{outline:0.007}).geometry;
@@ -1447,6 +1563,7 @@ function buildFrontExtra(kind,t0,zFront){
 
 // I handa (ståande gjenstandar)
 function buildHandExtra(kind,up){
+  if(kind==='polkagris')return buildCandyCane(up);
   if(kind==='mikrofon'){
     addMesh(up,new THREE.CylinderGeometry(0.025,0.018,0.26,16),std(0x1a1a1a,{roughness:.4}),[0,0.1,0]);
     addMesh(up,new THREE.SphereGeometry(0.05,20,14),metal(0x9aa2aa,{roughness:.45}),[0,0.26,0],{outline:0.005});
@@ -1553,6 +1670,374 @@ function buildBunny(){
   for(const s of [-1,1])addMesh(d,new THREE.SphereGeometry(0.06,14,10),wh,[s*0.08,0.04,0.12]).scale.set(0.8,0.5,1.4);
 }
 
+/* ================= JUL ================= */
+const XMAS={lights:[],flakes:[],star:null,rudolf:null};
+const snowMat=()=>std(0xffffff,{roughness:.88,emissive:lin(0xcfe0ff),emissiveIntensity:.12});
+function snowBlob(parent,pos,rx,ry,rz,opt){
+  const m=addMesh(parent,lumpy(new THREE.SphereGeometry(1,28,16),0.035),(opt&&opt.mat)||snowMat(),pos,{cast:false,outline:opt&&opt.outline?0.012:0});
+  m.scale.set(rx,ry,rz);if(opt&&opt.ry!==undefined)m.rotation.y=opt.ry;return m;
+}
+function snowflakeCanvas(){
+  const c=mkCanvas(64),x=c.getContext('2d');
+  const g=x.createRadialGradient(32,32,0,32,32,30);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(0.45,'rgba(255,255,255,.85)');g.addColorStop(1,'rgba(255,255,255,0)');
+  x.fillStyle=g;x.beginPath();x.arc(32,32,30,0,TAU);x.fill();return c;
+}
+function crystalCanvas(){
+  const c=mkCanvas(64),x=c.getContext('2d');x.strokeStyle='#fff';x.lineWidth=3;x.lineCap='round';x.translate(32,32);
+  for(let i=0;i<6;i++){x.rotate(Math.PI/3);x.beginPath();x.moveTo(0,0);x.lineTo(0,26);x.moveTo(0,14);x.lineTo(7,20);x.moveTo(0,14);x.lineTo(-7,20);x.stroke()}
+  return c;
+}
+function buildChristmas(){
+  if(!JUL||!renderer)return;
+  // Vinterkveld: mørkeblå himmel med stjerner, så snøen syner
+  const c=burstCanvas.getContext('2d'),C=512;
+  const sky=c.createRadialGradient(C,C*0.9,40,C,C,720);sky.addColorStop(0,'#5a7fc0');sky.addColorStop(0.45,'#2b4680');sky.addColorStop(1,'#0c1631');
+  c.fillStyle=sky;c.fillRect(0,0,1024,1024);
+  for(let i=0;i<28;i++){c.beginPath();c.moveTo(C,C);c.arc(C,C,740,i*TAU/28,(i+0.5)*TAU/28);c.closePath();c.fillStyle='rgba(255,255,255,.035)';c.fill()}
+  for(let i=0;i<260;i++){const a=srand()*TAU,r=200+srand()*320;c.fillStyle='rgba(255,255,255,'+(0.3+srand()*0.7)+')';c.beginPath();c.arc(C+Math.cos(a)*r,C+Math.sin(a)*r,srand()*1.8+0.4,0,TAU);c.fill()}
+  burst.material.map.needsUpdate=true;
+  renderer.setClearColor(lin(0x1a2a52),1);
+  scene.add(new THREE.HemisphereLight(lin(0xbcd4ff),lin(0x2a3050),0.25));
+  const moon=new THREE.DirectionalLight(lin(0xbfd2ff),0.35);moon.position.set(-6,8,3);scene.add(moon);
+
+  // Snøteppe rundt teppet, med skavlar
+  const sc=mkCanvas(512),s2=sc.getContext('2d'),sg=s2.createRadialGradient(256,256,120,256,256,256);
+  sg.addColorStop(0,'#ffffff');sg.addColorStop(1,'#dfe9f8');s2.fillStyle=sg;s2.fillRect(0,0,512,512);
+  for(let i=0;i<900;i++){s2.fillStyle='rgba(170,195,235,'+srand()*0.25+')';s2.fillRect(srand()*512,srand()*512,2,2)}
+  const ring=addMesh(scene,new THREE.RingGeometry(4.25,7.8,96),std(0xffffff,{map:texOf(sc),roughness:.9,emissive:lin(0xcfe0ff),emissiveIntensity:.06}),[0.9,0.012,0.6],{cast:false});ring.rotation.x=-Math.PI/2;
+  for(let i=0;i<26;i++){const a=srand()*TAU,r=4.6+srand()*2.4;snowBlob(scene,[0.9+Math.cos(a)*r,0,0.6+Math.sin(a)*r],0.35+srand()*0.6,0.12+srand()*0.18,0.3+srand()*0.4,{ry:srand()*3})}
+
+  // Snø på podiet, med istappar og ein juleguirlande
+  snowBlob(scene,[0,0.63,-0.25],1.68,0.08,0.7,{outline:true});
+  for(let i=0;i<9;i++)snowBlob(scene,[-1.5+i*0.375+srand()*0.1,0.6,0.4],0.12+srand()*0.06,0.08,0.08);
+  const ice=new THREE.MeshPhysicalMaterial({color:lin(0xe6f4ff),roughness:.05,metalness:0,clearcoat:1,transparent:true,opacity:.85});
+  for(let i=0;i<14;i++){const h=0.06+srand()*0.14;const ic=addMesh(scene,new THREE.ConeGeometry(0.018,h,8),ice,[-1.55+i*0.24,0.6-h/2,0.44],{cast:false});ic.rotation.x=Math.PI}
+  const gp=[];for(let i=0;i<=30;i++){const u=i/30,x=-1.62+u*3.24;gp.push([x,0.55-Math.abs(Math.sin(u*Math.PI*4))*0.1,0.455])}
+  addMesh(scene,taperTube(gp,0.045,0.045,90,8),std(0x1f6b3a,{roughness:.8}),null,{cast:false});
+  for(let i=0;i<24;i++){const p=gp[Math.floor(i*30/24)];addMesh(scene,new THREE.SphereGeometry(0.03,10,8),lacq(i%3?0xd81c34:0xf2c14e),[p[0]+0.04,p[1]-0.03,0.5],{cast:false})}
+
+  // Snø på stativ, lyspærering og peikar
+  snowBlob(scene,[0,WHEEL_Y+WR+0.58,-0.08],0.13,0.06,0.52,{outline:true});
+  for(let i=0;i<15;i++){const a=Math.PI*(0.28+0.44*i/14),r=WR+0.36;snowBlob(scene,[Math.cos(a)*r,WHEEL_Y+Math.sin(a)*r+0.11,-0.34],0.17,0.065,0.15,{ry:-a})}
+  snowBlob(flapPivot,[0,0.1,0.01],0.13,0.06,0.09);
+
+  // Lyspærene får julefargar
+  const jc=[0xff3d4e,0x3ee07a,0xffd76a];
+  bulbs.forEach((b,i)=>{const c2=lin(jc[i%3]);b.col.copy(c2);b.mat.color.copy(c2);b.mat.emissive.copy(c2);b.spr.material.color.copy(c2)});
+
+  // Snø på gardinbanda
+  for(const xc of [-4.55,6.0])snowBlob(scene,[xc,2.72,-1.4],0.55,0.07,0.16,{outline:true});
+
+  buildTree(-2.85,-1.15);
+  buildSnowman(-2.3,1.75);
+  [[-1.85,1.2,0.42,0xd81c34,0xf2c14e],[-2.5,0.65,0.34,0x1f6b3a,0xf6f2ea],[-1.55,1.75,0.3,0x2a6ae0,0xffffff],[4.35,0.15,0.4,0xf2c14e,0xd81c34],[4.75,0.6,0.28,0xd81c34,0x1f6b3a]]
+    .forEach(([x,z,s,c1,c3],i)=>buildPresent(scene,x,z,s,c1,c3,0.3*i));
+
+  // Snøfall: små og store fnugg, pluss nokre krystallar
+  const mk=(n,size,tex,op)=>{const pos=new Float32Array(n*3),sp=[];
+    for(let i=0;i<n;i++){pos[i*3]=-6+srand()*14;pos[i*3+1]=srand()*8;pos[i*3+2]=-3+srand()*7;sp.push([0.35+srand()*0.5,srand()*TAU,0.2+srand()*0.4])}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+    const p=new THREE.Points(g,new THREE.PointsMaterial({size,map:texOf(tex),transparent:true,opacity:op,depthWrite:false,toneMapped:false,color:0xffffff}));
+    p.userData.sp=sp;p.frustumCulled=false;scene.add(p);XMAS.flakes.push(p)};
+  const n=isTouch?0.6:1;
+  mk(Math.round(1400*n),0.07,snowflakeCanvas(),0.9);
+  mk(Math.round(350*n),0.14,snowflakeCanvas(),0.95);
+  mk(Math.round(90*n),0.22,crystalCanvas(),0.9);
+
+  // Konfettien blir snø, raudt, grønt og gull
+  const cc=[0xffffff,0xffffff,0xd81c34,0x2fae5a,0xf2c14e,0xe8f2ff];
+  FX.confetti.forEach((k,i)=>k.m.material.color.copy(lin(cc[i%cc.length])));
+}
+function buildTree(x,z){
+  const t=new THREE.Group();t.position.set(x,0,z);scene.add(t);
+  addMesh(t,new THREE.CylinderGeometry(0.12,0.15,0.5,16),std(0x6b4423,{roughness:.9}),[0,0.25,0]);
+  const green=std(0x1d6b3c,{roughness:.75}),dark=std(0x14512d,{roughness:.8});
+  const tiers=[[1.05,1.1,0.45],[0.85,0.95,1.05],[0.65,0.85,1.6],[0.42,0.7,2.1]];
+  tiers.forEach(([r,h,y],k)=>{
+    const g=lumpy(new THREE.ConeGeometry(r,h,22,3),0.04);addMesh(t,g,k%2?dark:green,[0,y+h/2,0],{outline:0.012});
+    // snø på greinene
+    const s=addMesh(t,lumpy(new THREE.ConeGeometry(r*0.78,h*0.5,22,2,true),0.05),snowMat(),[0,y+h*0.62,0],{cast:false});s.scale.set(1.02,0.5,1.02);
+    for(let i=0;i<9;i++){const a=i*TAU/9+k;snowBlob(t,[Math.cos(a)*r*0.92,y+0.06,Math.sin(a)*r*0.92],0.13,0.05,0.1,{ry:-a})}
+  });
+  // julekuler og lys
+  const cols=[0xd81c34,0xf2c14e,0x2a6ae0,0xffffff,0xc44dff];
+  for(let i=0;i<22;i++){const k=i%4,[r,h,y]=tiers[k];const a=i*2.4,f=0.3+((i*37)%10)/14;const rr=r*(1-f)+0.05;
+    addMesh(t,new THREE.SphereGeometry(0.055,16,12),new THREE.MeshPhysicalMaterial({color:lin(cols[i%5]),metalness:.6,roughness:.15,clearcoat:1}),[Math.cos(a)*rr,y+h*f*0.85,Math.sin(a)*rr],{cast:false})}
+  for(let i=0;i<46;i++){const u=i/46,y=0.55+u*2.2,r=1.0*(1-u)+0.12,a=u*TAU*4.5;
+    const col=[0xfff1b0,0xff5566,0x66ff99,0x6fb8ff][i%4];
+    const mat=new THREE.MeshStandardMaterial({color:lin(col),emissive:lin(col),emissiveIntensity:1.6});
+    addMesh(t,new THREE.SphereGeometry(0.03,8,6),mat,[Math.cos(a)*r,y,Math.sin(a)*r],{cast:false});XMAS.lights.push(mat)}
+  // stjerne
+  const st=new THREE.Shape();for(let i=0;i<10;i++){const r=i%2?0.08:0.2,a=Math.PI/2+i*Math.PI/5;i?st.lineTo(Math.cos(a)*r,Math.sin(a)*r):st.moveTo(Math.cos(a)*r,Math.sin(a)*r)}
+  const sg=new THREE.Group();sg.position.set(0,2.98,0);t.add(sg);XMAS.star=sg;
+  addMesh(sg,new THREE.ExtrudeGeometry(st,{depth:0.04,bevelEnabled:true,bevelThickness:0.02,bevelSize:0.015,bevelSegments:2}),new THREE.MeshStandardMaterial({color:lin(0xffd34d),emissive:lin(0xffb020),emissiveIntensity:.9,metalness:.6,roughness:.25}),[0,0,-0.03],{cast:false});
+  const gl=new THREE.Sprite(new THREE.SpriteMaterial({map:texOf(glowCanvas),color:lin(0xffe08a),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,toneMapped:false}));gl.scale.set(1,1,1);sg.add(gl);XMAS.starGlow=gl;
+}
+function buildSnowman(x,z){
+  const s=new THREE.Group();s.position.set(x,0,z);s.rotation.y=0.5;scene.add(s);XMAS.snowman=s;
+  const sm=snowMat();
+  [[0.36,0.3],[0.27,0.78],[0.2,1.17]].forEach(([r,y])=>addMesh(s,lumpy(new THREE.SphereGeometry(r,28,20),0.02),sm,[0,y,0],{outline:0.01}));
+  const coal=std(0x1a1a1a,{roughness:.6});
+  for(const k of [-1,1])addMesh(s,new THREE.SphereGeometry(0.022,10,8),coal,[k*0.07,1.22,0.18],{cast:false});
+  for(let i=0;i<5;i++){const a=-0.5+i*0.25;addMesh(s,new THREE.SphereGeometry(0.014,8,6),coal,[Math.sin(a)*0.11,1.11-Math.cos(a)*0.03,0.18],{cast:false})}
+  for(let i=0;i<3;i++)addMesh(s,new THREE.SphereGeometry(0.025,10,8),coal,[0,0.88-i*0.12,0.26],{cast:false});
+  const nose=addMesh(s,new THREE.ConeGeometry(0.035,0.2,12),std(0xff7a1a,{roughness:.6}),[0,1.17,0.28]);nose.rotation.x=Math.PI/2;
+  const scarf=addMesh(s,new THREE.TorusGeometry(0.2,0.05,10,28),std(0xd81c34,{roughness:.8}),[0,1.0,0]);scarf.rotation.x=Math.PI/2;
+  addMesh(s,roundBox(0.09,0.28,0.03,0.015,2),std(0xd81c34,{roughness:.8}),[0.12,0.86,0.17],{cast:false}).rotation.z=0.25;
+  addMesh(s,new THREE.CylinderGeometry(0.2,0.2,0.02,24),coal,[0,1.34,0]);
+  addMesh(s,new THREE.CylinderGeometry(0.13,0.13,0.2,24),coal,[0,1.45,0],{outline:0.006});
+  addMesh(s,new THREE.CylinderGeometry(0.132,0.132,0.04,24),std(0xd81c34),[0,1.38,0],{cast:false});
+  const wood=std(0x5a3a20,{roughness:.9});
+  for(const k of [-1,1])addMesh(s,taperTube([[k*0.22,0.85,0],[k*0.42,0.98,0.02],[k*0.55,1.12,0.03]],0.018,0.01,10,5),wood,null,{cast:false});
+  snowBlob(s,[0,1.56,0],0.13,0.04,0.13);
+}
+function buildPresent(par,x,z,s,c1,c2,ry){
+  const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=ry;par.add(g);
+  addMesh(g,roundBox(s,s*0.8,s,0.03,3),lacq(c1,{roughness:.35}),[0,s*0.4,0],{outline:0.008});
+  const rb=lacq(c2,{roughness:.3});
+  addMesh(g,roundBox(s*1.02,s*0.82,s*0.14,0.01,2),rb,[0,s*0.4,0],{cast:false});
+  addMesh(g,roundBox(s*0.14,s*0.82,s*1.02,0.01,2),rb,[0,s*0.4,0],{cast:false});
+  for(const k of [-1,1]){const b=addMesh(g,new THREE.TorusGeometry(s*0.12,s*0.04,8,20),rb,[k*s*0.1,s*0.84,0]);b.rotation.y=Math.PI/2;b.rotation.z=k*0.5}
+  snowBlob(g,[s*0.18,s*0.81,-s*0.15],s*0.3,s*0.06,s*0.28);
+}
+// Snø på figuren (hovud, skuldrer) og følgjesvennen: legg snøen der han faktisk treffer
+function addFigureSnow(){
+  if(!JUL||!renderer||!person)return;
+  person.updateMatrixWorld(true);if(FIG.pet)FIG.pet.updateMatrixWorld(true);
+  const rc=new THREE.Raycaster();rc.camera=camera;
+  const drop=(target,attach,wp,rx,ry,rz)=>{
+    rc.set(new THREE.Vector3(wp.x,wp.y+3,wp.z),new THREE.Vector3(0,-1,0));
+    const hit=rc.intersectObject(target,true).find(h=>h.object.isMesh&&h.object.material!==OUTLINE);
+    if(!hit)return;const p=attach.worldToLocal(hit.point.clone());
+    const sc=new THREE.Vector3();attach.getWorldScale(sc);
+    snowBlob(attach,[p.x,p.y-0.005,p.z],rx/sc.x,ry/sc.y,rz/sc.z);
+  };
+  const v=new THREE.Vector3();
+  if(FIG.cfg.head!=='nissehue'&&FIG.head){FIG.head.getWorldPosition(v);drop(FIG.head,FIG.head,v,0.16,0.055,0.15)}
+  for(const a of [armL,armR]){a.sh.getWorldPosition(v);drop(a.sh,a.sh,v,0.12,0.04,0.11)}
+  if(FIG.petHead){FIG.petHead.getWorldPosition(v);drop(FIG.petHead,FIG.petHead,v,0.09,0.035,0.08)}
+}
+function updateChristmas(dt,t){
+  if(!JUL)return;
+  const wind=0.25+Math.sin(t*0.3)*0.2+Math.min(omega,25)*0.03;
+  for(const p of XMAS.flakes){const a=p.geometry.attributes.position,sp=p.userData.sp;
+    for(let i=0;i<sp.length;i++){const s=sp[i];let y=a.getY(i)-s[0]*dt,x=a.getX(i)+(wind*s[2]+Math.sin(t*1.3+s[1])*0.15)*dt;
+      if(y<0){y=8;x=-6+Math.random()*14}if(x>8)x-=14;a.setXYZ(i,x,y,a.getZ(i)+Math.cos(t+s[1])*0.03*dt)}
+    a.needsUpdate=true}
+  XMAS.lights.forEach((m,i)=>m.emissiveIntensity=0.4+1.6*(0.5+0.5*Math.sin(t*2.2+i*1.7)));
+  if(XMAS.star){XMAS.star.rotation.y=t*0.6;const g=0.9+Math.sin(t*3)*0.15;XMAS.starGlow.scale.set(g,g,1)}
+  if(XMAS.rudolf)XMAS.rudolf.emissiveIntensity=0.8+Math.sin(t*4)*0.6;
+  if(XMAS.snowman)XMAS.snowman.rotation.z=Math.sin(t*0.9)*0.02;
+}
+function playJingle(){
+  if(!JUL)return;
+  const E=659,G=784,C=523,D=587,seq=[[E,.15],[E,.15],[E,.3],[E,.15],[E,.15],[E,.3],[E,.15],[G,.15],[C,.2],[D,.1],[E,.45]];
+  let tt=0;seq.forEach(([f,d])=>{setTimeout(()=>{beep(f,d*1.1,'triangle',0.07);beep(f*2,d*0.6,'sine',0.02)},tt*1000);tt+=d+0.03});
+  for(let i=0;i<10;i++)setTimeout(()=>beep(3200+Math.random()*1500,0.06,'triangle',0.02),i*90); // bjøllekling
+}
+
+/* ---- juletilbehør til figuren ---- */
+function buildXmasHat(kind,face){
+  if(kind==='nissehue'){
+    const red=std(0xd2142c,{roughness:.85}),fur=std(0xffffff,{roughness:1});
+    addMesh(face,taperTube([[0,0.16,0],[0,0.36,-0.01],[0.06,0.55,-0.05],[0.22,0.62,-0.1],[0.36,0.5,-0.13],[0.4,0.36,-0.12]],0.335,0.04,40,28),red,null,{outline:0.008});
+    const br=addMesh(face,lumpy(new THREE.TorusGeometry(0.325,0.075,14,48),0.05),fur,[0,0.15,-0.01],{outline:0.008});br.rotation.x=Math.PI/2;br.scale.z=1.05;
+    addMesh(face,lumpy(new THREE.SphereGeometry(0.085,20,14),0.08),fur,[0.41,0.32,-0.12],{outline:0.006});
+  }else if(kind==='reinsdyrhorn'){
+    const brown=std(0x8a5a2b,{roughness:.8}),band=std(0x3a2a1a,{roughness:.6});
+    const b=addMesh(face,new THREE.TorusGeometry(0.335,0.018,8,40,Math.PI),band,[0,0.06,0],{cast:false});b.rotation.y=Math.PI/2;
+    for(const s of [-1,1]){
+      addMesh(face,taperTube([[s*0.2,0.3,0],[s*0.26,0.45,0],[s*0.3,0.6,-0.02],[s*0.28,0.72,-0.05]],0.035,0.015,16,8),brown,null,{outline:0.005});
+      addMesh(face,taperTube([[s*0.26,0.47,0],[s*0.38,0.55,0.01],[s*0.42,0.64,0]],0.022,0.01,10,6),brown,null,{cast:false});
+      addMesh(face,taperTube([[s*0.24,0.4,0],[s*0.14,0.5,0.03],[s*0.12,0.58,0.04]],0.02,0.009,10,6),brown,null,{cast:false});
+      const e=addMesh(face,new THREE.SphereGeometry(0.06,12,10),brown,[s*0.3,0.22,0],{cast:false});e.scale.set(0.5,1,0.4);e.rotation.z=s*0.8;
+    }
+  }
+}
+function buildCandyCane(up){
+  const cv=mkCanvas(128,32),x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,128,32);x.fillStyle='#d8102a';
+  for(let i=-2;i<10;i++){x.beginPath();x.moveTo(i*16,0);x.lineTo(i*16+8,0);x.lineTo(i*16+20,32);x.lineTo(i*16+12,32);x.closePath();x.fill()}
+  const tex=texOf(cv,{repeat:[6,1]});
+  addMesh(up,taperTube([[0,-0.05,0],[0,0.25,0],[0,0.5,0],[0.03,0.6,0],[0.1,0.63,0],[0.15,0.58,0],[0.15,0.52,0]],0.025,0.025,48,12),std(0xffffff,{map:tex,roughness:.25}),null,{outline:0.005});
+}
+function buildGiftSack(g0){
+  const s=new THREE.Group();s.position.set(0.05,0.5,-0.5);g0.add(s);
+  addMesh(s,lumpy(new THREE.SphereGeometry(0.4,28,20),0.05),std(0x8a2a1c,{roughness:.95}),null,{outline:0.01}).scale.set(1,1.15,0.75);
+  addMesh(s,new THREE.TorusGeometry(0.16,0.03,8,20),std(0xf2c14e),[0,0.42,0],{cast:false}).rotation.x=Math.PI/2;
+  [[0x2a6ae0,-0.1,0.55,0.2],[0x2fae5a,0.1,0.58,0.17],[0xd81c34,0,0.66,0.14]].forEach(([c,x,y,sz],i)=>{const b=addMesh(s,roundBox(sz,sz,sz,0.02,2),lacq(c),[x,y,0],{outline:0.006});b.rotation.set(0.3*i,0.5*i,0.2)});
+}
+function buildReindeer(){
+  const d=new THREE.Group();d.position.set(3.95,0,1.35);d.rotation.y=-0.55;scene.add(d);FIG.pet=d;FIG.petEars=[];
+  const br=std(0x8a5a32,{roughness:.85}),lt=std(0xe6cfa8,{roughness:.85}),dk=std(0x3a2414,{roughness:.6}),ant=std(0xd9c39a,{roughness:.7});
+  addMesh(d,new THREE.SphereGeometry(0.22,28,20),br,[0,0.5,-0.05],{outline:0.008}).scale.set(0.8,0.85,1.35);
+  addMesh(d,new THREE.SphereGeometry(0.15,20,14),lt,[0,0.5,0.15],{cast:false}).scale.set(0.8,0.9,0.6);
+  for(const [sx,sz] of [[-1,1],[1,1],[-1,-1],[1,-1]]){addMesh(d,limbGeo(0.045,0.035,0.38),br,[sx*0.1,0.4,sz*0.17]);addMesh(d,new THREE.SphereGeometry(0.04,10,8),dk,[sx*0.1,0.02,sz*0.17+0.02]).scale.set(1,0.6,1.2)}
+  const hd=new THREE.Group();hd.position.set(0,0.82,0.27);d.add(hd);FIG.petHead=hd;
+  addMesh(hd,limbGeo(0.08,0.07,0.25),br,[0,-0.0,-0.08]).rotation.x=-0.6;
+  addMesh(hd,new THREE.SphereGeometry(0.12,24,18),br,[0,0.02,0],{outline:0.006}).scale.set(0.9,0.9,1.1);
+  addMesh(hd,new THREE.SphereGeometry(0.08,18,14),lt,[0,-0.03,0.11]).scale.set(0.95,0.8,1.1);
+  const nm=new THREE.MeshStandardMaterial({color:lin(0xff2030),emissive:lin(0xff2030),emissiveIntensity:1.2,roughness:.2});XMAS.rudolf=nm;
+  addMesh(hd,new THREE.SphereGeometry(0.04,16,12),nm,[0,-0.01,0.2],{cast:false});
+  const ng=new THREE.Sprite(new THREE.SpriteMaterial({map:texOf(glowCanvas),color:lin(0xff3040),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,toneMapped:false}));ng.position.set(0,-0.01,0.22);ng.scale.set(0.25,0.25,1);hd.add(ng);
+  for(const s of [-1,1]){
+    addMesh(hd,new THREE.SphereGeometry(0.02,10,8),std(0x111111,{roughness:.1}),[s*0.055,0.06,0.09],{cast:false});
+    const e=new THREE.Group();e.position.set(s*0.1,0.08,-0.02);hd.add(e);FIG.petEars.push(e);addMesh(e,new THREE.SphereGeometry(0.04,10,8),br,[s*0.03,0,0]).scale.set(1.4,0.5,0.7);
+    addMesh(hd,taperTube([[s*0.05,0.1,-0.03],[s*0.1,0.25,-0.06],[s*0.18,0.36,-0.06],[s*0.2,0.45,-0.03]],0.02,0.01,14,6),ant,null,{outline:0.004});
+    addMesh(hd,taperTube([[s*0.1,0.25,-0.06],[s*0.04,0.33,-0.02]],0.014,0.007,8,5),ant,null,{cast:false});
+    addMesh(hd,taperTube([[s*0.17,0.34,-0.06],[s*0.27,0.38,-0.08]],0.013,0.006,8,5),ant,null,{cast:false});
+  }
+  const tail=new THREE.Group();tail.position.set(0,0.58,-0.33);d.add(tail);FIG.petTail=tail;addMesh(tail,new THREE.SphereGeometry(0.05,10,8),lt);
+  const col=addMesh(d,new THREE.TorusGeometry(0.1,0.02,8,24),std(0xd81c34),[0,0.72,0.2]);col.rotation.x=1.1;
+  addMesh(d,new THREE.SphereGeometry(0.03,12,10),metal(0xf0c040),[0,0.64,0.27],{cast:false});
+}
+
+/* ---------- Julepynt, del 2: nordlys, lyslenker, kransar, lykter, pepperkakehus, glitrande snø ---------- */
+function buildAurora(){
+  const mat=new THREE.ShaderMaterial({
+    uniforms:{t:{value:0}},transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,toneMapped:false,
+    vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+    fragmentShader:[
+      'uniform float t;varying vec2 vUv;',
+      'void main(){vec3 col=vec3(0.0);float x=vUv.x;',
+      ' for(int i=0;i<3;i++){float fi=float(i);',
+      '  float y0=0.30+fi*0.1+0.11*sin(x*3.1+t*0.13+fi*1.9)+0.04*sin(x*9.0-t*0.27+fi*2.3);',
+      '  float d=vUv.y-y0;',
+      '  float c=smoothstep(-0.05,0.0,d)*exp(-max(d,0.0)*(5.0+fi*1.5));',
+      '  float rays=0.55+0.45*sin(x*70.0+sin(x*6.0+t*0.35+fi)*4.0+fi*2.0);',
+      '  float pulse=0.75+0.25*sin(t*0.5+fi*2.1+x*4.0);',
+      '  vec3 g=mix(vec3(0.15,1.0,0.55),vec3(0.55,0.35,1.0),clamp(d*3.0+fi*0.25,0.0,1.0));',
+      '  col+=g*c*rays*pulse*(0.55-fi*0.12);}',
+      ' float fade=smoothstep(0.0,0.18,x)*smoothstep(1.0,0.82,x)*smoothstep(0.0,0.2,vUv.y)*smoothstep(1.0,0.75,vUv.y);',
+      ' gl_FragColor=vec4(col*fade*1.5,1.0);}'
+    ].join('\n')});
+  const m=new THREE.Mesh(new THREE.PlaneGeometry(20,7),mat);m.position.set(0.7,4.6,-4.85);m.renderOrder=-1;scene.add(m);XMAS.aurora=mat;
+}
+// Lyslenke langs ei kurve, med glød rundt kvar pære
+function lightString(pts,n,cols){
+  const curve=new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(...p)));
+  addMesh(scene,new THREE.TubeGeometry(curve,80,0.012,5,false),std(0x1d3a22,{roughness:.7}),null,{cast:false});
+  for(let i=0;i<n;i++){const p=curve.getPoint((i+0.5)/n),col=cols[i%cols.length];
+    const mat=new THREE.MeshStandardMaterial({color:lin(col),emissive:lin(col),emissiveIntensity:1.6,roughness:.3});
+    const b=addMesh(scene,new THREE.SphereGeometry(0.045,10,8),mat,[p.x,p.y-0.04,p.z],{cast:false});b.scale.set(0.8,1.25,0.8);
+    addMesh(scene,new THREE.CylinderGeometry(0.022,0.022,0.04,8),std(0x2a4a2e),[p.x,p.y-0.0,p.z],{cast:false});
+    const g=new THREE.Sprite(new THREE.SpriteMaterial({map:texOf(glowCanvas),color:lin(col),blending:THREE.AdditiveBlending,transparent:true,opacity:.55,depthWrite:false,toneMapped:false}));
+    g.scale.set(0.34,0.34,1);g.position.set(p.x,p.y-0.04,p.z+0.02);scene.add(g);
+    XMAS.lights.push(mat);XMAS.glows.push(g)}
+}
+function buildWreath(x,y,z,s){
+  const w=new THREE.Group();w.position.set(x,y,z);w.scale.setScalar(s);scene.add(w);
+  const g1=std(0x1d6b3c,{roughness:.8}),g2=std(0x2f8a4a,{roughness:.75}),g3=std(0x14512d,{roughness:.85});
+  addMesh(w,new THREE.TorusGeometry(0.42,0.12,12,40),g3,null,{outline:0.01});
+  for(let i=0;i<70;i++){const a=srand()*TAU,r=0.42+(srand()-0.5)*0.2,zz=(srand()-0.3)*0.12;
+    const n=addMesh(w,new THREE.ConeGeometry(0.035,0.2,5),[g1,g2,g3][i%3],[Math.cos(a)*r,Math.sin(a)*r,zz],{cast:false});
+    n.rotation.z=a+(srand()-0.5)*1.4;n.rotation.x=(srand()-0.5)*0.8}
+  for(let i=0;i<14;i++){const a=srand()*TAU,r=0.42+(srand()-0.5)*0.16;addMesh(w,new THREE.SphereGeometry(0.035,10,8),lacq(0xd81c34,{roughness:.2}),[Math.cos(a)*r,Math.sin(a)*r,0.1],{cast:false})}
+  for(let i=0;i<5;i++){const a=0.4+i*1.1;addMesh(w,new THREE.SphereGeometry(0.05,14,10),new THREE.MeshPhysicalMaterial({color:lin(0xf2c14e),metalness:.7,roughness:.15,clearcoat:1}),[Math.cos(a)*0.44,Math.sin(a)*0.44,0.12],{cast:false})}
+  // sløyfe
+  const red=lacq(0xd81c34,{roughness:.35});const b=new THREE.Group();b.position.set(0,-0.42,0.14);w.add(b);
+  for(const k of [-1,1]){const l=addMesh(b,new THREE.TorusGeometry(0.1,0.04,8,20),red,[k*0.1,0.02,0],{outline:0.006});l.scale.set(1,0.6,0.5);l.rotation.z=k*0.3;
+    const tail=addMesh(b,roundBox(0.07,0.26,0.02,0.01,2),red,[k*0.06,-0.15,0],{cast:false});tail.rotation.z=k*0.25}
+  addMesh(b,new THREE.SphereGeometry(0.05,12,10),red,null,{cast:false});
+  snowBlob(w,[0,0.5,0.03],0.28,0.06,0.12);snowBlob(w,[-0.3,0.38,0.05],0.14,0.04,0.09,{ry:0.5});snowBlob(w,[0.32,0.36,0.05],0.13,0.04,0.09,{ry:-0.5});
+  XMAS.wreaths.push(w);
+}
+function buildLantern(x,z,s){
+  const l=new THREE.Group();l.position.set(x,0,z);l.scale.setScalar(s);scene.add(l);
+  const iron=std(0x1e1e22,{roughness:.45,metalness:.6});
+  addMesh(l,roundBox(0.34,0.05,0.34,0.015,2),iron,[0,0.025,0],{outline:0.006});
+  addMesh(l,roundBox(0.38,0.05,0.38,0.015,2),iron,[0,0.6,0],{outline:0.006});
+  const roof=addMesh(l,new THREE.ConeGeometry(0.28,0.2,4),iron,[0,0.72,0],{outline:0.006});roof.rotation.y=Math.PI/4;
+  const ring=addMesh(l,new THREE.TorusGeometry(0.06,0.012,6,16),iron,[0,0.86,0],{cast:false});
+  for(const [a,b] of [[-1,-1],[1,-1],[-1,1],[1,1]])addMesh(l,new THREE.CylinderGeometry(0.015,0.015,0.55,6),iron,[a*0.15,0.32,b*0.15],{cast:false});
+  const glass=new THREE.MeshPhysicalMaterial({color:lin(0xfff0d0),transparent:true,opacity:.18,roughness:.05,metalness:0,clearcoat:1,depthWrite:false});
+  addMesh(l,new THREE.BoxGeometry(0.3,0.53,0.3),glass,[0,0.32,0],{cast:false});
+  addMesh(l,new THREE.CylinderGeometry(0.06,0.06,0.2,16),std(0xf6f0e0,{roughness:.6,emissive:lin(0xffc070),emissiveIntensity:.25}),[0,0.15,0],{cast:false});
+  const flameMat=new THREE.MeshBasicMaterial({color:lin(0xffd27a),toneMapped:false});
+  const fl=addMesh(l,new THREE.SphereGeometry(0.03,10,8),flameMat,[0,0.29,0],{cast:false});fl.scale.set(0.8,1.8,0.8);
+  const g=new THREE.Sprite(new THREE.SpriteMaterial({map:texOf(glowCanvas),color:lin(0xffb040),blending:THREE.AdditiveBlending,transparent:true,opacity:.9,depthWrite:false,toneMapped:false}));
+  g.scale.set(0.9,0.9,1);g.position.set(0,0.3,0);l.add(g);
+  snowBlob(l,[0,0.75,0],0.2,0.06,0.2);
+  XMAS.flames.push({fl,g,ph:srand()*10});
+}
+function buildGingerbreadHouse(x,z,ry){
+  const h=new THREE.Group();h.position.set(x,0,z);h.rotation.y=ry;scene.add(h);
+  const gb=std(0xb86a2c,{roughness:.75}),icing=std(0xffffff,{roughness:.5,emissive:lin(0xe0ecff),emissiveIntensity:.1});
+  addMesh(h,roundBox(0.7,0.45,0.55,0.03,3),gb,[0,0.225,0],{outline:0.008});
+  // gavlar
+  const sh=new THREE.Shape();sh.moveTo(-0.35,0);sh.lineTo(0.35,0);sh.lineTo(0,0.3);sh.closePath();
+  for(const k of [-1,1])addMesh(h,new THREE.ExtrudeGeometry(sh,{depth:0.04,bevelEnabled:false}),gb,[0,0.45,k>0?0.235:-0.275],{cast:false});
+  // tak med snø (glasur)
+  for(const k of [-1,1]){const r=addMesh(h,roundBox(0.44,0.035,0.66,0.015,2),gb,[k*0.18,0.6,-0.02],{outline:0.008});r.rotation.z=-k*0.72;
+    const s=addMesh(h,roundBox(0.46,0.03,0.68,0.015,2),icing,[k*0.19,0.625,-0.02],{cast:false});s.rotation.z=-k*0.72}
+  for(let i=0;i<7;i++){for(const k of [-1,1])addMesh(h,new THREE.SphereGeometry(0.025,8,6),icing,[k*0.34,0.47,-0.3+i*0.1],{cast:false})}
+  // dør og vindauge med lys
+  addMesh(h,roundBox(0.14,0.22,0.02,0.04,3),std(0x6b3a18,{roughness:.7}),[0,0.11,0.28],{cast:false});
+  const win=new THREE.MeshStandardMaterial({color:lin(0xffd88a),emissive:lin(0xffb84a),emissiveIntensity:1.1});
+  for(const k of [-1,1]){addMesh(h,roundBox(0.11,0.11,0.02,0.01,2),win,[k*0.22,0.27,0.28],{cast:false});
+    addMesh(h,roundBox(0.14,0.02,0.025,0.008,1),icing,[k*0.22,0.33,0.285],{cast:false});}
+  // sukkertøy
+  const cols=[0xd81c34,0x2fae5a,0xf2c14e,0x2a6ae0];
+  for(let i=0;i<8;i++)addMesh(h,new THREE.SphereGeometry(0.03,10,8),lacq(cols[i%4],{roughness:.2}),[-0.3+i*0.085,0.43,0.28],{cast:false});
+  // pipe
+  addMesh(h,roundBox(0.09,0.16,0.09,0.01,2),gb,[0.2,0.75,-0.1],{outline:0.006});snowBlob(h,[0.2,0.84,-0.1],0.06,0.025,0.06);
+  const pg=new THREE.Sprite(new THREE.SpriteMaterial({map:texOf(glowCanvas),color:lin(0xffb84a),blending:THREE.AdditiveBlending,transparent:true,opacity:.5,depthWrite:false,toneMapped:false}));
+  pg.scale.set(0.9,0.6,1);pg.position.set(0,0.27,0.35);h.add(pg);
+}
+function buildSparkle(){
+  const n=isTouch?160:320,pos=new Float32Array(n*3);
+  for(let i=0;i<n;i++){const a=srand()*TAU,r=4.3+Math.sqrt(srand())*3.4;pos[i*3]=0.9+Math.cos(a)*r;pos[i*3+1]=0.03+srand()*0.04;pos[i*3+2]=0.6+Math.sin(a)*r}
+  for(let k=0;k<2;k++){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos.slice(k*n*1.5|0,(k+1)*n*1.5|0),3));
+    const m=new THREE.PointsMaterial({size:0.06,map:texOf(crystalCanvas()),color:lin(0xe8f4ff),transparent:true,opacity:.8,blending:THREE.AdditiveBlending,depthWrite:false,toneMapped:false});
+    scene.add(new THREE.Points(g,m));XMAS.sparkle.push(m)}
+}
+function buildChristmas2(){
+  if(!JUL||!renderer)return;
+  XMAS.glows=[];XMAS.wreaths=[];XMAS.flames=[];XMAS.sparkle=[];
+  buildAurora();
+  const cols=[0xff3d4e,0x3ee07a,0xffd76a,0x6fb8ff,0xff8ad8];
+  // to bogar langs toppen og ned langs gardinkantane
+  lightString([[-3.5,6.1,-1.15],[-2.4,5.45,-1.1],[-1.0,5.75,-1.1],[0.7,6.05,-1.15]],12,cols);
+  lightString([[0.7,6.05,-1.15],[2.3,5.75,-1.1],[3.7,5.45,-1.1],[4.9,6.1,-1.15]],12,cols);
+  lightString([[-3.35,6.1,-1.15],[-3.6,4.6,-1.05],[-3.95,3.2,-1.0],[-4.1,2.75,-1.0]],10,cols);
+  lightString([[4.75,6.1,-1.15],[5.0,4.6,-1.05],[5.35,3.2,-1.0],[5.5,2.75,-1.0]],10,cols);
+  buildWreath(-3.95,4.15,-1.0,0.62);buildWreath(5.4,4.15,-1.0,0.62);
+  buildLantern(-3.35,0.55,0.9);buildLantern(-1.2,2.25,0.7);buildLantern(4.25,1.65,0.75);
+  buildGingerbreadHouse(5.1,-0.35,-0.5);
+  buildSparkle();
+  // varm glød frå treet og lyktene
+  const warm=new THREE.PointLight(lin(0xffb860),0.55,5,2);warm.position.set(-2.6,1.6,-0.2);scene.add(warm);XMAS.warm=warm;
+}
+function updateChristmas2(dt,t){
+  if(!JUL||!XMAS.glows)return;
+  if(XMAS.aurora)XMAS.aurora.uniforms.t.value=t;
+  // glødene følgjer blinkinga på pærene (lyslenkene ligg sist i lista)
+  const off=XMAS.lights.length-XMAS.glows.length;
+  XMAS.glows.forEach((g,i)=>{const m=XMAS.lights[off+i];if(m)g.material.opacity=0.12+0.3*(m.emissiveIntensity/2)});
+  XMAS.flames.forEach(f=>{const k=0.85+0.1*Math.sin(t*13+f.ph)+0.07*Math.sin(t*23.7+f.ph*2);f.fl.scale.set(0.8,1.8*k,0.8);f.g.material.opacity=0.65+0.3*(k-0.78)*3;const s=0.8+0.15*k;f.g.scale.set(s,s,1)});
+  XMAS.sparkle.forEach((m,i)=>m.opacity=0.35+0.45*(0.5+0.5*Math.sin(t*(2.1+i*0.7)+i*2)));
+  XMAS.wreaths.forEach((w,i)=>w.rotation.z=Math.sin(t*0.8+i*2)*0.03);
+  if(XMAS.warm)XMAS.warm.intensity=0.5+0.08*Math.sin(t*7)+0.05*Math.sin(t*11.3);
+}
+// Strikka julesjerf med striper og frynser
+function scarfCanvas(){
+  const c=mkCanvas(256,64),x=c.getContext('2d');
+  for(let i=0;i<16;i++){x.fillStyle=i%4===3?'#f6f2ea':(i%4===1?'#1f6b3a':'#d81c34');x.fillRect(i*16,0,16,64)}
+  x.globalAlpha=.18;x.strokeStyle='#000';for(let i=0;i<64;i++){x.beginPath();x.moveTo(i*4,0);x.lineTo(i*4+3,64);x.stroke()}
+  return c;
+}
+function buildScarf(t0,zFront){
+  const tex=texOf(scarfCanvas(),{repeat:[3,1]});const mat=std(0xffffff,{map:tex,roughness:.95});
+  const ring=addMesh(t0,new THREE.TorusGeometry(0.2,0.075,14,40),mat,[0,1.0,0.02],{outline:0.008});
+  ring.rotation.x=Math.PI/2+0.25;ring.scale.set(1.05,1,0.95);
+  const knot=addMesh(t0,new THREE.SphereGeometry(0.08,16,12),mat,[0.15,0.93,zFront(0.1,0.94)+0.06],{outline:0.006});knot.scale.set(1,0.8,0.8);
+  const endTex=texOf(scarfCanvas(),{repeat:[1,0.6]});endTex.rotation=Math.PI/2;endTex.center.set(0.5,0.5);
+  const emat=std(0xffffff,{map:endTex,roughness:.95});
+  [[0.2,0.7,0.07,-0.22],[0.12,0.74,0.09,0.06]].forEach(([x,y,dz,rz])=>{
+    const e=addMesh(t0,roundBox(0.11,0.3,0.035,0.015,2),emat,[x,y,zFront(x,y)+dz],{outline:0.006});e.rotation.z=rz;e.rotation.x=-0.12;
+    for(let i=0;i<5;i++){const fr=addMesh(e,new THREE.CylinderGeometry(0.007,0.005,0.06,4),std(0xf6f2ea),[-0.04+i*0.02,-0.175,0],{cast:false})}
+  });
+}
+
 /* ================= Figuren ================= */
 function buildPerson(cfg){
   cfg=Object.assign({},FIG_DEFAULT,cfg||FIG_CFG);
@@ -1579,7 +2064,7 @@ function buildPerson(cfg){
   const hairM=std(0xffffff,{map:hairTex,roughness:.55,bumpMap:hairTex,bumpScale:.003});
   const hairSide=std(hexNum(mixHexHex(cfg.hairCol,'#ffffff',0.12)),{map:hairTex,roughness:.6});
   const browM=std(hexNum(mixHexHex(cfg.hairCol,'#3a2010',0.35)),{roughness:.7});
-  FIG.holdPose=['flagg','kaffi','paraply','ballong','mikrofon','trofe','is','tryllestav','pizza','glodesverd'].includes(cfg.hand);
+  FIG.holdPose=['polkagris','flagg','kaffi','paraply','ballong','mikrofon','trofe','is','tryllestav','pizza','glodesverd'].includes(cfg.hand);
   const fem=cfg.body==='dame';
 
   /* ---- føter og bein ---- */
@@ -1682,6 +2167,7 @@ function buildPerson(cfg){
     addMesh(gg,new THREE.CylinderGeometry(0.247,0.247,0.072,40,1,true,-0.7,1.4),new THREE.MeshPhysicalMaterial({color:lin(0xff8a1a),metalness:.7,roughness:.08,clearcoat:1,side:THREE.DoubleSide}),[0,0,0.02],{cast:false});
   }else if(cfg.front==='saksofon')buildSax(torsoGrp,brass,zFront);
   else if(cfg.front==='kamera'||cfg.front==='lei')buildFrontExtra(cfg.front,torsoGrp,zFront);
+  else if(cfg.front==='skjerf')buildScarf(torsoGrp,zFront);
   else if(cfg.front==='medalje'){
     const strap=[];for(let a=0;a<=1;a+=0.05){const ang=Math.PI*(0.15+0.7*a),r=0.2;strap.push([Math.cos(ang)*r,1.05-Math.sin(Math.PI*a)*0.38,0.12+Math.sin(ang)*0.15])}
     addMesh(torsoGrp,taperTube(strap,0.012,0.012,30,6),lacq(0x4d8fff),null,{cast:false});
@@ -1717,6 +2203,8 @@ function buildPerson(cfg){
   else if(cfg.pet==='rev')buildFox();
   else if(cfg.pet==='kanin')buildBunny();
   else if(cfg.pet==='robot')buildRobot();
+  else if(cfg.pet==='reinsdyr')buildReindeer();
+  addFigureSnow();
 }
 function mixHexHex(a,b,t){const m=mixHex(a,b,t).match(/\d+/g).map(Number);return '#'+m.map(v=>v.toString(16).padStart(2,'0')).join('')}
 function limbGeo(r1,r2,len){return lathe(capsuleProfile(r1,r2,len),24)}
@@ -1790,7 +2278,7 @@ function buildHead(cfg,skin,noseM,black,hairM,hairSide,browM,beardTex){
   }
   // hår
   const hair=new THREE.Group();face.add(hair);FIG.hair=hair;
-  const hatOn=!['ingen','krone','partyhatt','hovudtelefonar'].includes(cfg.head);
+  const hatOn=!['ingen','krone','partyhatt','hovudtelefonar','reinsdyrhorn'].includes(cfg.head);
   if(cfg.hair!=='skalla'){
     addMesh(face,new THREE.SphereGeometry(0.318,40,20,Math.PI/2+1.25,TAU-2.5,Math.PI*0.18,Math.PI*0.36),hairSide);
     if(!hatOn)addMesh(hair,deformHead(new THREE.SphereGeometry(0.327,48,24,0,TAU,0,Math.PI*0.31),0.327),hairM,[0,0.035,-0.02],{outline:0.01});
@@ -2222,6 +2710,7 @@ function finish(){
   FIG.dance=isRecord?'spin':['jump','wave','spin'][Math.floor(Math.random()*3)];FX.doneT=0;
   setBtn('🎰 Spel igjen','',false);
   if(renderer){spawnSparks(tmpV.set(0,WHEEL_Y+WR+0.3,0.5),26,4);spawnConfetti()}
+  playJingle();
   setTimeout(()=>showResult(idx,spinSec,isRecord),1600);
 }
 
@@ -2516,7 +3005,7 @@ function stopSong(){setEq(false);if(spCtrl){try{spCtrl.pause()}catch(e){}}else{$
 $('songPlay').addEventListener('click',e=>{e.stopPropagation();if(spCtrl){try{spCtrl.resume?spCtrl.resume():spCtrl.play()}catch(err){spCtrl.play()}}});
 // Tilfeldig rekkjefølgje utan gjentaking: alle låtene blir spelte før nokon kjem att, og aldri same låt to gonger på rad
 function nextSong(){
-  let bag=[];try{bag=JSON.parse(localStorage.getItem('fgh-songbag')||'[]')}catch(e){}
+  let bag=[];try{bag=JSON.parse(localStorage.getItem(SONGBAG_KEY)||'[]')}catch(e){}
   bag=bag.filter(id=>SONGS.some(s=>s.id===id));
   if(!bag.length){
     bag=SONGS.map(s=>s.id);
@@ -2525,7 +3014,7 @@ function nextSong(){
     if(bag.length>1&&bag[0]===last)bag.push(bag.shift());
   }
   const id=bag.shift();
-  try{localStorage.setItem('fgh-songbag',JSON.stringify(bag));localStorage.setItem('fgh-lastsong',id)}catch(e){}
+  try{localStorage.setItem(SONGBAG_KEY,JSON.stringify(bag));localStorage.setItem('fgh-lastsong',id)}catch(e){}
   return SONGS.find(s=>s.id===id)||SONGS[0];
 }
 function showResult(idx,spinSec,isRecord){
@@ -2750,6 +3239,7 @@ $('bRandom').addEventListener('click',()=>{
   for(const k of Object.keys(FIG_OPTIONS)){const o=FIG_OPTIONS[k];const v=o.values[Math.floor(Math.random()*o.values.length)];FIG_CFG[k]=o.type==='color'?v:v[0]}
   saveFigCfg();scheduleRebuild();renderBuilder();
 });
+$('bJul').addEventListener('click',()=>{Object.assign(FIG_CFG,{head:'nissehue',top:'julegenser',back:'gavesekk',hand:'polkagris',pet:'reinsdyr',front:'skjerf'});saveFigCfg();scheduleRebuild();renderBuilder()});
 $('bReset').addEventListener('click',()=>{FIG_CFG=Object.assign({},FIG_DEFAULT);saveFigCfg();scheduleRebuild();renderBuilder()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&builderOpen)closeBuilder()});
 
@@ -2932,10 +3422,11 @@ function update(dt,now){
   }
   camera.lookAt(tmpL);
   updateExtras(dt,t);
+  updateChristmas(dt,t);updateChristmas2(dt,t);
   const bub=$('figBubble'),showBub=state==='idle'&&!builderOpen&&isOpen&&!figDone()&&FIG.head&&!$('modal').classList.contains('open');
   if(showBub){
     FIG.head.getWorldPosition(tmpV);tmpV.y+=0.6;tmpV.project(camera);
-    bub.style.left=((tmpV.x+1)/2*stage.clientWidth)+'px';bub.style.top=((1-tmpV.y)/2*stage.clientHeight)+'px';
+    const rx=(tmpV.x+1)/2*stage.clientWidth,bw=bub.offsetWidth||200,cx=Math.max(bw/2+8,Math.min(stage.clientWidth-bw/2-8,rx));bub.style.left=cx+'px';bub.style.setProperty('--ax',Math.max(18,Math.min(bw-18,rx-cx+bw/2))+'px');bub.style.top=((1-tmpV.y)/2*stage.clientHeight)+'px';
     if(bub.hidden)bub.hidden=false;
   }else if(!bub.hidden)bub.hidden=true;
 }
@@ -2959,7 +3450,7 @@ if(document.fonts&&document.fonts.load)document.fonts.load('800 92px Syne').then
 document.addEventListener('visibilitychange',()=>{last=performance.now()});
 /* ================= Alltid nyaste versjon ================= */
 // Auk dette talet kvar gong ei ny index.html blir lasta opp til GitHub.
-const APP_VERSION='2026-10-29.10';
+const APP_VERSION='2026-12-10.3';
 let pendingVersion=null;
 function reloadTo(v){
   const u=new URL(location.href);u.searchParams.set('v',v);
@@ -2991,5 +3482,36 @@ setInterval(()=>{if(pendingVersion&&canReloadNow())reloadTo(pendingVersion)},200
 requestAnimationFrame(loop);
 </script>
 <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+<script>
+/* Julepynt på sida: snøfall og snø på kort, knappar og overskrifter */
+(function(){
+  if(!document.documentElement.classList.contains('jul'))return;
+  const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const box=document.createElement('div');box.id='pageSnow';box.setAttribute('aria-hidden','true');document.body.appendChild(box);
+  const n=red?0:(innerWidth<600?28:55);
+  for(let i=0;i<n;i++){const s=document.createElement('span');s.textContent=Math.random()<0.35?'❄':'●';
+    const sz=Math.random()<0.35?10+Math.random()*12:3+Math.random()*5;
+    s.style.cssText='left:'+Math.random()*100+'%;font-size:'+sz+'px;animation-duration:'+(7+Math.random()*10)+'s,'+(3+Math.random()*3)+'s;animation-delay:-'+Math.random()*15+'s,-'+Math.random()*3+'s;opacity:'+(0.5+Math.random()*0.5);
+    box.appendChild(s)}
+  const cap=el=>{if(!el||el.querySelector(':scope>.snowcap'))return;const c=document.createElement('span');c.className='snowcap';c.setAttribute('aria-hidden','true');el.appendChild(c)};
+  const caps=()=>document.querySelectorAll('.board,.mini-board,.stat,.btn-outer,.fig-cta,.save-box,.timebar,h1').forEach(cap);
+  caps();setTimeout(caps,1500);
+  // stage har overflow:hidden, så snøen ligg i eit eige lag oppå kanten
+  const st=document.getElementById('stage'),g=document.getElementById('game');
+  if(st&&g){const c=document.createElement('span');c.className='snowcap stagecap';c.setAttribute('aria-hidden','true');g.appendChild(c);
+    const pos=()=>{c.style.top=(st.offsetTop-12)+'px';c.style.left=(st.offsetLeft+8)+'px';c.style.width=(st.offsetWidth-16)+'px'};pos();addEventListener('resize',pos);setInterval(pos,1500)}
+  // stjernehimmel og lyslenke over toppen
+  const st2=document.createElement('div');st2.id='stars';st2.setAttribute('aria-hidden','true');document.body.prepend(st2);
+  const pl=document.createElement('div');pl.id='pageLights';pl.setAttribute('aria-hidden','true');document.body.appendChild(pl);
+  const drawLights=()=>{const W=document.documentElement.clientWidth,sw=W<600?120:190,n=Math.ceil(W/sw);let d='',html='';
+    const cols=['#ff3d4e','#3ee07a','#ffd76a','#6fb8ff','#ff8ad8'];let k=0;
+    for(let i=0;i<n;i++){const x0=i*sw,x1=x0+sw;d+=(i?'':'M0 4 ')+'Q'+(x0+sw/2)+' 34 '+x1+' 4 ';
+      for(const f of [0.18,0.5,0.82]){const x=x0+f*sw,tt=f,y=4*(1-tt)*(1-tt)+2*34*tt*(1-tt)+4*tt*tt;const c=cols[k++%cols.length];
+        html+='<i style="left:'+x+'px;top:'+(y+1)+'px;background:'+c+';--c:'+c+';animation-delay:-'+(Math.random()*2.4).toFixed(2)+'s"></i>'}}
+    pl.innerHTML='<svg viewBox="0 0 '+W+' 46" preserveAspectRatio="none"><path d="'+d+'" fill="none" stroke="#14141c" stroke-width="2"/></svg>'+html};
+  drawLights();let lt;addEventListener('resize',()=>{clearTimeout(lt);lt=setTimeout(drawLights,150)});
+  const h=document.querySelector('header h1');if(h){const tag=document.createElement('span');tag.className='jul-tag';tag.textContent='God jul! 🎄';h.appendChild(tag)}
+})();
+</script>
 </body>
 </html>
