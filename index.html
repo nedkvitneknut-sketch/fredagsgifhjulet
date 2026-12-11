@@ -1401,8 +1401,14 @@ const FIG_OPTIONS={
 };
 function loadFigCfg(){try{const c=Object.assign({},FIG_DEFAULT,JSON.parse(localStorage.getItem('fgh-figur')||'{}'));if(c.logo===true)c.logo='aege';if(c.logo===false)c.logo='ingen';return c}catch(e){return Object.assign({},FIG_DEFAULT)}}
 let FIG_CFG=loadFigCfg();
-try{if(JUL&&!localStorage.getItem('fgh-figur')){FIG_CFG.head='nissehue';FIG_CFG.top='julegenser';FIG_CFG.front='skjerf'}}catch(e){}
+
 function saveFigCfg(){try{localStorage.setItem('fgh-figur',JSON.stringify(FIG_CFG))}catch(e){}}
+// Jula: alle startar i juleklede (nisselue, julegenser og sjerf) éin gong per julesesong.
+// Resten av figuren (kropp, hår, skjegg osb.) blir ståande, og ein kan byte etterpå.
+try{if(JUL){const d=new Date(),y=d.getMonth()===0?d.getFullYear()-1:d.getFullYear(),k='fgh-julklede-'+y;
+  const had=!!localStorage.getItem('fgh-figur');
+  if(!had||!localStorage.getItem(k)){FIG_CFG.head='nissehue';FIG_CFG.top='julegenser';FIG_CFG.front='skjerf';
+    if(had)saveFigCfg();localStorage.setItem(k,'1')}}}catch(e){}
 
 const _strandCache={};
 function strandTex(hex,dir){
@@ -3469,7 +3475,7 @@ if(document.fonts&&document.fonts.load)document.fonts.load('800 92px Syne').then
 document.addEventListener('visibilitychange',()=>{last=performance.now()});
 /* ================= Alltid nyaste versjon ================= */
 // Auk dette talet kvar gong ei ny index.html blir lasta opp til GitHub.
-const APP_VERSION='2026-12-10.4';
+const APP_VERSION='2026-12-11.1';
 let pendingVersion=null;
 function reloadTo(v){
   const u=new URL(location.href);u.searchParams.set('v',v);
